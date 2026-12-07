@@ -1,6 +1,6 @@
 {
  "source": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-07",
  "events": [
   {
    "id": 4824,
@@ -228,6 +228,15 @@
    "minutes": "120분"
   },
   {
+   "id": 5188,
+   "title": "최유리 콘서트 2026 : 머무름 ENCORE",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "time": "토 18시 / 일 17시",
+   "place": "티켓링크 라이브 아레나(핸드볼경기장)",
+   "minutes": "120분"
+  },
+  {
    "id": 5178,
    "title": "2026 DAY6 Special Concert ‘The Present’",
    "start": "2026-12-18",
@@ -341,6 +350,24 @@
    "start": "2027-01-22",
    "end": "2027-01-24",
    "time": "금 오후 8시 / 토 오후 6시 / 일 오후 4시",
+   "place": "KSPO DOME",
+   "minutes": "120분"
+  },
+  {
+   "id": 5175,
+   "title": "캣츠아이 첫 단독 내한공연",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "time": "",
+   "place": "KSPO DOME",
+   "minutes": ""
+  },
+  {
+   "id": 5187,
+   "title": "2027 CNBLUE LIVE '에바뛰콘 - KEEP DREAMIN', KEEP RUNNIN''",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "time": "2027년 02월 20일(토) ~ 2027년 02월 21일(일)  토 18시 / 일 17시",
    "place": "KSPO DOME",
    "minutes": "120분"
   }
