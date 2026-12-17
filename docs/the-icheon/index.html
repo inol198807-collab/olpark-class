@@ -404,7 +404,7 @@ addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>80));
     if(!m.classList.contains('on')) return;
     m.classList.remove('on');
     m.setAttribute('aria-hidden','true');
-    vf.src='';
+    vf.removeAttribute('src');
     document.body.classList.remove('vlock');
     if(last && last.focus) last.focus();
   }
