@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>정우당 | 서울 한복판, 대문 안의 한옥</title>
+<meta name="description" content="서울 종로구 성균관로16길 9. 2026년 2월 신축 독채 한옥, 1톤 특대형 자쿠지와 대나무 마당. 기준 4인·최대 8인, 1박 380,000원부터, 혜화역·창덕궁 도보권, 네이버 예약.">
+<meta property="og:title" content="정우당 | 서울 종로, 대문 안의 한옥">
+<meta property="og:description" content="서울의 하루가, 대문 안에서 느려집니다. 종로 명륜1가, 2026년 2월 신축 독채 한옥 정우당.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1713;--paper:#faf6ef;--line:#e7ded1;--mute:#7b7165;--steel:#2c3340;--night:#0c1220;--accent:#b98b4d;--glow:#ffd9a1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;font-weight:300;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.en{font-family:'Cormorant Garamond',serif;letter-spacing:.18em;text-transform:uppercase}
+header.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:18px 40px;color:#fff;transition:.3s}
+header.top.solid{background:rgba(250,246,239,.94);color:var(--ink);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Gowun Batang',serif;font-size:20px;font-weight:400;letter-spacing:.02em}
+.logo small{display:block;font-family:'Cormorant Garamond',serif;font-size:11px;letter-spacing:.32em;opacity:.8;margin-top:2px;text-transform:uppercase}
+nav a{margin-left:26px;font-size:13.5px;text-decoration:none;opacity:.9}
+.btn{display:inline-block;padding:12px 26px;border-radius:2px;font-size:13.5px;text-decoration:none;letter-spacing:.05em}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.line{border:1px solid currentColor}
+.btn.dark{background:var(--steel);color:#fff}
+.hero{position:relative;height:100vh;min-height:680px;color:#fff;overflow:hidden;background:#0a0b10}
+.hero>img,.hero>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero>picture{position:absolute;inset:0;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,8,14,.55) 0%,rgba(6,8,14,0) 26%),linear-gradient(90deg,rgba(8,9,15,.93) 0%,rgba(8,9,15,.78) 34%,rgba(8,9,15,.32) 60%,rgba(8,9,15,.1) 82%),linear-gradient(0deg,rgba(8,9,15,.72),transparent 50%)}
+.hero .in{position:relative;z-index:2;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 7vw;gap:40px}
+.hero .kick{font-size:11px;letter-spacing:.3em;color:var(--glow);margin-bottom:24px}
+.hero h1{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(32px,4.3vw,58px);line-height:1.36;letter-spacing:-.01em;text-shadow:0 2px 26px rgba(0,0,0,.45)}
+.hero p.sub{margin:26px 0 34px;font-size:15.5px;opacity:.93;max-width:540px;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.vid{flex:0 0 auto;width:250px;text-decoration:none;color:#fff;cursor:pointer;display:block}
+.vid .fr{position:relative;width:250px;height:444px;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.3);transition:box-shadow .3s}
+.vid:hover .fr{box-shadow:0 22px 60px rgba(0,0,0,.7)}
+.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 8px 26px rgba(0,0,0,.4);transition:transform .25s}
+.vid .play:after{content:"";display:block;margin-left:5px;border-left:16px solid var(--steel);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.vid:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+.vid:focus-visible{outline:2px solid var(--glow);outline-offset:6px;border-radius:14px}
+.vid .fr img{width:100%;height:100%;object-fit:cover}
+.vid .fr:after{content:"";position:absolute;inset:auto 0 0 0;height:52%;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent)}
+.vid .tag{position:absolute;top:12px;left:12px;z-index:2;font-size:11px;background:rgba(250,246,239,.95);color:var(--ink);padding:4px 10px;border-radius:20px;letter-spacing:.04em}
+.vid .cap{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;font-size:12.5px;line-height:1.5}
+.vid .cap b{display:block;font-size:14.5px;font-weight:500;margin-bottom:2px}
+.vid .note{display:block;margin-top:10px;font-size:12px;opacity:.85;text-align:center}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);background:var(--night);color:#fff}
+.facts div{padding:30px 34px;border-right:1px solid rgba(255,255,255,.1)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:20px;font-weight:400;color:var(--glow);margin-bottom:2px;letter-spacing:.01em}
+.facts span{font-size:12.5px;opacity:.66}
+section{padding:120px 7vw}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(28px,3.1vw,40px);line-height:1.5;margin-bottom:22px;letter-spacing:-.01em}
+.lead{font-size:15.5px;color:var(--mute);max-width:640px}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:center}
+.split.rev{grid-template-columns:1fr 1.15fr}
+.split.rev .txt{order:2}
+.big{width:100%;aspect-ratio:4/3;object-fit:cover}
+.list{margin-top:30px;border-top:1px solid var(--line)}
+.list div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.list span{color:var(--mute);text-align:right}
+.night{background:var(--night);color:#f2eee8}
+.night .eyebrow{color:var(--glow)}
+.night h2{color:#fff}
+.night .lead{color:rgba(242,238,232,.72)}
+.band{position:relative;height:80vh;min-height:480px;color:#fff;display:flex;align-items:flex-end;padding:0 7vw 70px;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.band:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,10,16,.92),rgba(8,10,16,.14) 64%,rgba(8,10,16,.34));z-index:1}
+.band .t{position:relative;z-index:2;max-width:660px}
+.band .eyebrow{color:var(--glow)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:50px}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:18px}
+.card h3{font-weight:500;font-size:17px;margin-bottom:6px;letter-spacing:.01em}
+.card p{font-size:13.5px;color:var(--mute)}
+.water{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.water figure{position:relative;margin:0;overflow:hidden}
+.water img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.water figcaption{position:absolute;inset:auto 0 0 0;padding:26px 24px 20px;color:#fff;background:linear-gradient(0deg,rgba(6,8,14,.94) 0%,rgba(6,8,14,.78) 44%,rgba(6,8,14,.22) 80%,transparent)}
+.water figcaption b{display:block;font-size:19px;font-weight:500;margin-bottom:3px}
+.water figcaption span{font-size:13px;opacity:.88}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;grid-auto-flow:dense;gap:10px;margin-top:44px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .t2{grid-row:span 2}
+.gal .w2{grid-column:span 2}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.price{background:#fff;border:1px solid var(--line);padding:40px}
+.small{font-size:12.5px;color:var(--mute);margin-top:14px;line-height:1.7}
+.final{text-align:center;background:var(--steel);color:#fff}
+.final h2{margin-bottom:14px}
+.final p{opacity:.85;margin-bottom:34px;font-size:15px}
+footer{padding:40px 7vw;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.mbar{display:none}
+.vidm{display:none}
+body.vlock{overflow:hidden}
+.vmodal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:58px 18px 18px}
+.vmodal.on{display:flex}
+.vmodal .bd{position:absolute;inset:0;background:rgba(6,8,14,.9);backdrop-filter:blur(6px)}
+.vmodal .box{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:14px}
+.vmodal .fm{position:relative;width:min(calc((100vh - 170px) * 0.5625),calc(100vw - 36px),420px);aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 26px 80px rgba(0,0,0,.65)}
+.vmodal .fm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vmodal .x{position:absolute;top:-46px;right:0;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.4);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.vmodal .x:hover{background:rgba(255,255,255,.2)}
+.vmodal .ol{font-size:13px;color:#efe9dd;text-decoration:none;letter-spacing:.02em;border-bottom:1px solid rgba(239,233,221,.45);padding-bottom:2px}
+.vmodal .ol:hover{color:#fff;border-color:#fff}
+@media(max-height:700px){.vmodal .fm{width:min(calc((100vh - 130px) * 0.5625),calc(100vw - 36px),360px)}}
+@media(max-width:1100px){
+ .hero .vid{display:none}
+ .vidm{display:block;background:var(--night);padding:34px 20px;text-align:center}
+ .vidm .vid{display:block;margin:0 auto;width:100%;max-width:280px}
+ .vidm .vid .fr{width:100%;height:auto;aspect-ratio:9/16}
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .water{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+ header.top{padding:14px 20px}
+ nav{display:none}
+ header.top .btn{display:none}
+ .hero .in{padding:0 22px;align-items:flex-end;padding-bottom:104px}
+ .hero>img,.hero>picture img{object-position:50% 62%}
+ .hero:after{background:linear-gradient(180deg,rgba(6,8,14,.55) 0%,rgba(6,8,14,0) 20%),linear-gradient(0deg,rgba(8,9,15,.96) 0%,rgba(8,9,15,.88) 38%,rgba(8,9,15,.6) 62%,rgba(8,9,15,.24) 100%)}
+ .hero p.sub{font-size:14.5px}
+ .hero .kick{font-size:10px;letter-spacing:.2em}
+ .facts{grid-template-columns:1fr 1fr}
+ .facts div{padding:20px 18px;border-bottom:1px solid rgba(255,255,255,.1)}
+ .facts b{font-size:17px}
+ section{padding:80px 22px}
+ .split,.split.rev,.info{grid-template-columns:1fr;gap:36px}
+ .split.rev .txt{order:0}
+ .cards{grid-template-columns:1fr;gap:34px}
+ .water figcaption{padding:20px}
+ .water figcaption b{font-size:18px}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .gal .w2{grid-column:span 2}
+ .band{height:64vh;padding:0 22px 50px}
+ .price{padding:26px 20px}
+ .list div{flex-direction:column;gap:2px}
+ .list span{text-align:left}
+ body{padding-bottom:64px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line)}
+ .mbar a{flex:1;text-align:center;padding:16px 0;font-size:14.5px;text-decoration:none}
+ .mbar a.go{background:var(--steel);color:#fff}
+}
+/* 스테이 담빛 전용 */
+.rate{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px}
+.rate th,.rate td{padding:14px 8px;border-bottom:1px solid var(--line);text-align:center}
+.rate th{font-weight:400;color:var(--mute);font-size:12.5px;letter-spacing:.02em}
+.rate td:first-child,.rate th:first-child{text-align:left}
+.rate td.n{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.03em;white-space:nowrap;color:var(--steel)}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.twins a{display:block;padding:20px;border:1px solid var(--line);background:#fff;text-decoration:none;text-align:center;transition:.2s}
+.twins a:hover{border-color:var(--accent)}
+.twins a b{display:block;font-size:16px;font-weight:500;color:var(--steel);margin-bottom:2px}
+.twins a span{font-size:12.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{font-size:12.5px;border:1px solid var(--line);background:#fff;padding:7px 14px;border-radius:30px;color:var(--steel)}
+.dup{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.dup figure{margin:0}
+.dup img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dup figcaption{margin-top:14px;font-size:17px;font-weight:500}
+.dup figcaption span{display:block;font-size:13px;color:var(--mute);font-weight:300;margin-top:4px}
+.note-line{font-size:12.5px;color:var(--mute);margin-top:18px;line-height:1.7}
+.quote{margin-top:44px;padding:34px 38px;border-left:2px solid var(--accent);background:#fff}
+.quote p{font-size:15.5px;line-height:1.85;color:var(--steel);font-family:'Gowun Batang',serif}
+.quote cite{display:block;margin-top:14px;font-size:12.5px;color:var(--mute);font-style:normal;font-family:'Noto Sans KR',sans-serif}
+.duo{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;margin-top:50px;align-items:stretch;height:640px}
+.duo figure{margin:0;overflow:hidden;min-height:0}
+.duo img{width:100%;height:100%;object-fit:cover;min-height:0}
+.duo .col{display:grid;grid-template-rows:1fr 1fr;gap:24px;min-height:0}
+.seal{position:absolute;right:7vw;bottom:38px;z-index:2;font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:.34em;color:rgba(255,255,255,.6);writing-mode:vertical-rl;text-transform:uppercase}
+@media(max-width:820px){
+ .twins{grid-template-columns:1fr 1fr}
+ .rate td.n{font-size:17px}
+ .dup{grid-template-columns:1fr}
+ .duo{grid-template-columns:1fr;height:auto}
+ .duo .col{grid-template-rows:auto auto}
+ .duo figure{height:auto}
+ .duo img,.duo .col img{height:auto;aspect-ratio:4/3}
+ .quote{padding:24px 20px}
+ .seal{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="logo">정우당<small>Hanok Stay · Jongno, Seoul</small></div>
+  <nav>
+    <a href="#stay">집</a><a href="#yard">마당</a><a href="#jj">자쿠지</a><a href="#living">거실·주방</a><a href="#near">주변</a><a href="#gallery">사진</a><a href="#rate">요금·예약</a>
+  </nav>
+  <a class="btn light" href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener">예약하기</a>
+</header>
+
+<div class="hero">
+  <picture>
+    <source media="(max-width:820px)" srcset="img/hero_m.jpg" alt="해 질 녘, 불이 켜진 정우당의 대문과 대나무 마당">
+    <img src="img/hero.jpg" alt="해 질 녘, 불이 켜진 정우당의 대문과 대나무 마당">
+  </picture>
+  <div class="in">
+    <div>
+      <div class="kick">SEOUL · JONGNO · HANOK STAY</div>
+      <h1>서울의 하루가,<br>대문 안에서 느려집니다</h1>
+      <p class="sub">종로 명륜1가, 2026년 2월에 새로 지은 독채 한옥입니다. 창덕궁과 창경궁, 혜화역이 걸어갈 거리에 있고, 대문을 닫으면 대나무 마당과 1톤 자쿠지가 우리 일행만의 공간이 됩니다.</p>
+      <div class="cta">
+        <a class="btn light" href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener">네이버에서 예약</a>
+        <a class="btn line" href="#rate">요금 보기</a>
+      </div>
+    </div>
+    <a class="vid" href="https://www.youtube.com/shorts/-rZYHMkaESY" target="_blank" rel="noopener" data-video aria-label="정우당 소개 영상 예시 재생">
+      <div class="fr"><img src="img/video_play.jpg" alt="정우당 소개 영상 예시"><span class="tag">예시 영상</span><span class="play" aria-hidden="true"></span>
+        <div class="cap"><b>정우당에서의 하루</b>한옥의 밤, 자쿠지까지</div></div>
+      <span class="note">이 자리에 정우당 릴스가 들어갑니다</span>
+    </a>
+  </div>
+  <div class="seal">Jeongwoo-dang</div>
+</div>
+
+<div class="vidm">
+  <a class="vid" href="https://www.youtube.com/shorts/-rZYHMkaESY" target="_blank" rel="noopener" data-video aria-label="정우당 소개 영상 예시 재생">
+    <div class="fr"><img src="img/video_play.jpg" alt="정우당 소개 영상 예시"><span class="tag">예시 영상</span><span class="play" aria-hidden="true"></span>
+      <div class="cap"><b>정우당에서의 하루</b>한옥의 밤, 자쿠지까지</div></div>
+    <span class="note">이 자리에 정우당 릴스가 들어갑니다</span>
+  </a>
+</div>
+
+<div class="facts">
+  <div><b>2026년 2월 신축</b><span>한옥체험업 인허가 2026.02.09 · 새 목재와 새 온돌</span></div>
+  <div><b>기준 4인 · 최대 8인</b><span>독채 한옥, 온 가족이 함께</span></div>
+  <div><b>1톤 특대형 자쿠지</b><span>성인 4명이 들어가는 마당 뷰 스파</span></div>
+  <div><b>혜화역 · 창덕궁 도보권</b><span>종로 성균관로16길, 대학로 곁</span></div>
+</div>
+
+<section id="stay">
+  <div class="split">
+    <img class="big" src="img/house.jpg" alt="창가에 놓인 다구와 창밖으로 보이는 대나무 마당, 정우당">
+    <div class="txt">
+      <div class="eyebrow">The House</div>
+      <h2>대문을 열면,<br>대나무 마당이 먼저 보입니다</h2>
+      <p class="lead">서울 종로 명륜1가, 성균관로 골목 끝의 독채 한옥입니다. 2026년 2월에 새로 지어 기둥과 서까래는 한옥 그대로, 침구와 주방, 욕실은 새것입니다. 대청마루에 앉으면 골목 소리가 잠시 멀어집니다.</p>
+      <div class="list">
+        <div>위치<span>서울 종로구 성균관로16길 9, 1층(명륜1가)</span></div>
+        <div>구조<span>2026년 2월 신축 독채 한옥</span></div>
+        <div>침실<span>침실 2 · 퀸베드 3</span></div>
+        <div>욕실<span>욕실 2 (자쿠지실 + 화장실)</span></div>
+        <div>기준 · 최대 인원<span>4인 · 8인(네이버 예약 기준)</span></div>
+        <div>입실 · 퇴실<span>오후 3시 · 오전 11시</span></div>
+        <div>주차<span>무료 2대 (숙소 담 옆)</span></div>
+        <div>반려동물<span>동반 불가</span></div>
+      </div>
+      <div class="twins">
+        <a href="#jj"><b>1톤 자쿠지</b><span>성인 4명이 들어가는 특대형</span></a>
+        <a href="#yard"><b>대나무 마당</b><span>대청마루와 포토존</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="dup">
+    <figure><img src="img/eve_autumn.jpg" alt="해 질 녘, 불이 켜진 정우당의 마당과 한옥"><figcaption>해 질 녘의 정우당<span>노을이 들면 마당과 창에 불이 켜집니다</span></figcaption></figure>
+    <figure><img src="img/eve_winter.jpg" alt="눈 내린 겨울 저녁의 정우당 마당"><figcaption>눈 내린 날의 정우당<span>겨울에도 온돌은 훈훈합니다</span></figcaption></figure>
+  </div>
+  <div class="cards">
+    <div class="card"><img src="img/card_living.jpg" alt="55인치 TV와 긴 식탁, 전통 도자기 선반이 있는 거실"><h3>거실</h3><p>55인치 TV와 전통 다과상, 다도 세트, 도자기가 놓여 있습니다. 남녀 한복 한 벌도 촬영용으로 준비되어 있습니다.</p></div>
+    <div class="card"><img src="img/card_kitchen.jpg" alt="2구 인덕션과 식탁, 수납장이 있는 주방"><h3>주방</h3><p>2구 인덕션과 6인 식기, 조리도구가 모두 있습니다. 커피머신과 대용량 세탁기·건조기도 함께 준비되어 있습니다.</p></div>
+    <div class="card"><img src="img/card_bed.jpg" alt="퀸베드 두 개와 전통 등이 놓인 침실"><h3>잠자리</h3><p>퀸베드 세 개가 침실 두 곳에 놓여 있습니다. 방문자 리뷰에서 ‘침구가 좋아요’가 가장 많이 꼽혔습니다.</p></div>
+    <div class="card"><img src="img/card_bath.jpg" alt="세면대와 샤워 시설이 있는 욕실"><h3>욕실</h3><p>자쿠지실과 별도의 화장실이 있습니다. 벽걸이 히터가 있어 한겨울에도 따뜻하게 씻을 수 있습니다.</p></div>
+  </div>
+  <p class="note-line">표기는 네이버 예약·플레이스에 정우당이 등록한 내용을 그대로 옮겼습니다.</p>
+  <div class="quote">
+    <p>“신축이라 시설도 너무너무 깔끔하고 인테리어도 신경써서 잘 해놓으신게 느껴졌습니다. 날이 갑자기 좀 추워졌었는데 난방도 엄청 잘되어서 훈훈하게 잘 잤어요.”</p>
+    <cite>네이버 방문자 리뷰 · 5점</cite>
+  </div>
+</section>
+
+<div class="band" id="yard">
+  <img src="img/band_yard.jpg" alt="해 질 녘 정우당의 마당과 대청마루, 대나무">
+  <div class="t">
+    <div class="eyebrow">The Yard</div>
+    <h2>대청마루에 앉으면,<br>골목 소리가 멀어집니다</h2>
+    <p>돌과 모래가 깔리고 대나무가 자라는 작은 마당입니다. 대청마루에 앉아 차를 마시거나, 밤에는 마당 불빛 아래에서 와인 한 잔을 나누어 보세요. 사진이 잘 나오는 자리라는 후기가 이어집니다. 마당을 사이에 두고 침실과 거실, 주방, 자쿠지실이 모두 이어집니다.</p>
+  </div>
+</div>
+
+<section class="night" id="jj">
+  <div class="eyebrow">Jacuzzi · Night</div>
+  <h2>물을 채우면,<br>마당이 욕조 너머로 들어옵니다</h2>
+  <p class="lead">정우당의 자쿠지는 일반 자쿠지의 두 배, 약 1톤 용량입니다. 가로 101cm, 세로 195cm, 높이 50cm로 성인 네 명이 함께 들어갈 수 있습니다. 자쿠지실에 앉아 프라이빗한 마당을 바라보면, 노천탕에 온 듯한 밤이 됩니다.</p>
+  <div class="water">
+    <figure><img src="img/jac_snow.jpg" alt="눈 내린 마당을 바라보는 정우당의 자쿠지"><figcaption><b>눈 온 날의 자쿠지</b><span>창밖에는 눈 쌓인 마당, 안에는 따뜻한 물</span></figcaption></figure>
+    <figure><img src="img/jac_wide.jpg" alt="1톤 용량의 특대형 자쿠지"><figcaption><b>1톤 특대형 자쿠지</b><span>성인 네 명이 함께 들어가는 크기</span></figcaption></figure>
+    <figure><img src="img/jac_vanity.jpg" alt="자쿠지 옆에 놓인 세면대와 수납장"><figcaption><b>자쿠지실 옆 세면대</b><span>수건과 헤어드라이기가 준비되어 있습니다</span></figcaption></figure>
+    <figure><img src="img/night_court.jpg" alt="밤, 불이 켜진 정우당의 마당"><figcaption><b>밤의 마당</b><span>대문과 창에 불이 들어오면 정우당의 밤이 시작됩니다</span></figcaption></figure>
+  </div>
+  <p class="note-line" style="color:rgba(242,238,232,.55)">자쿠지실은 화장실과 함께 있습니다. 바디워시·샴푸·핸드워시가 있고 샤워도 가능합니다. 영유아를 동반한 경우 자쿠지 이용 시 보호자의 각별한 주의가 필요합니다.</p>
+</section>
+
+<section id="living">
+  <div class="split rev">
+    <div class="txt">
+      <div class="eyebrow">Living · Kitchen</div>
+      <h2>다과 한 상 차리고,<br>하루를 마무리합니다</h2>
+      <p class="lead">거실에는 55인치 TV와 전통 다과상, 다도 세트, 도자기가 놓여 있습니다. 남녀 한복 한 벌도 촬영용으로 준비되어 있습니다. 주방에는 2구 인덕션과 6인 식기, 조리도구, 커피머신이 있고, 대용량 세탁기와 건조기가 있어 며칠을 머물러도 좋습니다.</p>
+      <div class="chips">
+        <span>55인치 TV</span><span>다도 세트·전통 다과상</span><span>남녀 한복 1세트</span><span>커피머신</span><span>2구 인덕션</span><span>6인 식기·조리도구</span><span>세탁기·건조기</span><span>냉장고·전자레인지</span><span>아기 의자·아기 침대</span><span>와이파이</span><span>무료 주차 2대</span><span>단체 이용 가능</span>
+      </div>
+    </div>
+    <img class="big" src="img/living_wide.jpg" alt="거실과 주방을 잇는 긴 수납장, TV와 전통 도자기">
+  </div>
+  <div class="duo">
+    <figure><img src="img/dining.jpg" alt="전통 다과상이 놓인 거실 식탁"><figcaption></figcaption></figure>
+    <div class="col">
+      <figure><img src="img/hanbok.jpg" alt="벽에 걸린 남녀 한복 한 벌"><figcaption></figcaption></figure>
+      <figure><img src="img/teapot.jpg" alt="창가 다과상 위의 찻주전자와 찻잔"><figcaption></figcaption></figure>
+    </div>
+  </div>
+  <p class="note-line">아기 침대는 예약 시 미리 말씀해 주시면 준비해 드립니다. 유아 침구는 제공되지 않습니다.</p>
+  <div class="quote">
+    <p>“성인 4명이 여유있게 생활할 수 있었고, ··· 모든 생활가전이 최신형으로 갖추어져 있고 주방 식기와 집기도 잘 구비되어 집보다 편안했습니다. 특히 스파 공간이 너무나 훌륭했습니다.”</p>
+    <cite>네이버 예약 리뷰 · 4.5점</cite>
+  </div>
+</section>
+
+<section id="near" style="background:#fff">
+  <div class="split">
+    <img class="big" src="img/near_gate.jpg" alt="밤, 불이 켜진 정우당의 대문">
+    <div class="txt">
+      <div class="eyebrow">Around</div>
+      <h2>낮에는 창덕궁,<br>밤에는 대학로 소극장</h2>
+      <p class="lead">서울 여행의 출발점이자 하루의 끝입니다. 낮에는 창덕궁과 창경궁, 광화문과 경복궁을 걷고, 저녁에는 혜화동 먹자골목과 대학로 소극장으로 이어집니다.</p>
+      <div class="list">
+        <div>도보 1분<span>국민생활관 버스정류장(종로07·08) · 고기집·칼국수집·편의점</span></div>
+        <div>도보 5분<span>혜화동 로터리 버스정류장 · 로컬 식당 · 대형마트</span></div>
+        <div>도보 10분<span>혜화역 · 한성대입구역 · 대학로 소극장가</span></div>
+        <div>공항버스<span>인천공항 6011번 → 성대입구 하차 → 도보 5분</span></div>
+        <div>주차<span>숙소 담 옆 무료 2대(전용선 없음)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="night" id="gallery" style="background:#0a0f1a">
+  <div class="eyebrow">Gallery</div>
+  <h2>사진으로 보는<br>정우당</h2>
+  <p class="lead">해 질 녘의 마당과 눈 내린 날, 1톤 자쿠지, 거실과 주방, 침실까지. 정우당이 직접 찍어 올린 사진으로 구성했습니다.</p>
+  <div class="gal">
+    <img class="w2 t2" src="img/g_sunset.jpg" alt="해 질 녘, 불이 켜진 정우당의 마당과 대문">
+    <img src="img/g_bluehour.jpg" alt="해 질 녘 정우당의 마당과 한옥">
+    <img src="img/band_yard.jpg" alt="해 질 녘 정우당의 마당과 대청마루">
+    <img src="img/g_beams.jpg" alt="한옥 서까래와 등">
+    <img src="img/g_bed2.jpg" alt="퀸베드 침실">
+    <img src="img/eve_winter.jpg" alt="눈 내린 겨울 저녁의 정우당">
+    <img src="img/jac_wide.jpg" alt="1톤 자쿠지">
+    <img src="img/g_lantern.jpg" alt="한지 등이 달린 천장">
+    <img src="img/g_hall.jpg" alt="한옥 복도">
+    <img src="img/near_steps.jpg" alt="돌계단과 마당">
+    <img class="w2" src="img/living_wide.jpg" alt="거실과 주방">
+    <img src="img/g_kitchen_shelf.jpg" alt="주방 수납장">
+    <img src="img/g_coffee.jpg" alt="커피머신">
+    <img src="img/g_jac_snow.jpg" alt="눈 내린 마당을 바라보는 자쿠지">
+    <img src="img/jac_vanity.jpg" alt="자쿠지실 세면대">
+    <img src="img/hanbok.jpg" alt="남녀 한복">
+    <img src="img/g_vase.jpg" alt="청자 도자기">
+    <img src="img/night_court.jpg" alt="밤의 마당">
+    <img src="img/g_window.jpg" alt="창가 풍경">
+    <img src="img/dining.jpg" alt="전통 다과상">
+    <img src="img/g_bedroom2.jpg" alt="침실">
+    <img src="img/teapot.jpg" alt="창가 다과상 위의 찻주전자">
+    <img src="img/jac_snow.jpg" alt="눈 온 날의 자쿠지">
+    <img src="img/card_bed.jpg" alt="퀸베드 침실">
+  </div>
+  <p class="note-line" style="color:rgba(242,238,232,.55)">사진은 네이버 예약·플레이스에 정우당이 올린 사진입니다.</p>
+</section>
+
+<section id="rate">
+  <div class="info">
+    <div>
+      <div class="eyebrow">Rate</div>
+      <h2>요금 안내</h2>
+      <table class="rate">
+        <tr><th>구분</th><th>요금(원)</th><th>인원</th></tr>
+        <tr><td>정우당 독채(숙박)</td><td class="n">380,000 ~ 750,000</td><td>기준 4인 · 최대 8인</td></tr>
+      </table>
+      <p class="small">2026-12-18 네이버 예약 표시 기준입니다. 평일 380,000원, 주말 470,000~520,000원, 연말 750,000원 구간으로 날짜에 따라 달라집니다. 실제 결제 금액은 예약 화면에서 날짜를 선택하면 확인됩니다.</p>
+      <div class="list">
+        <div>입실 · 퇴실<span>15:00 · 11:00</span></div>
+        <div>구성<span>독채 한옥 · 침실 2(퀸베드 3) · 욕실 2(자쿠지실 포함) · 거실 · 주방</span></div>
+        <div>추가 인원<span>1인당 30,000원 (유아·성인 구분 없음, 네이버 예약 안내)</span></div>
+        <div>주차<span>무료 2대 (전용선 없음, 숙소 담 옆)</span></div>
+        <div>유의<span>반려동물 동반 불가 · 금연 · 개인 화기 금지 · 밤 9시 이후 소음 자제</span></div>
+        <div>주소<span>서울 종로구 성균관로16길 9, 1층</span></div>
+        <div>문의<span>010-5390-2428</span></div>
+      </div>
+      <p class="small">요금·규정은 네이버 예약을 그대로 옮겼습니다. 취소·환불 규정은 예약 화면에서 확인해 주세요.</p>
+    </div>
+    <div class="price">
+      <div class="eyebrow">Reservation</div>
+      <h2 style="font-size:25px">날짜를 넣으면<br>바로 확인됩니다</h2>
+      <p class="small" style="margin-top:0">네이버 예약에서 날짜와 인원을 넣으면 실제 예약 가능 여부와 요금이 나옵니다. 전화로도 예약할 수 있습니다.</p>
+      <div class="twins">
+        <a href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener"><b>네이버 예약</b><span>실시간 날짜 · 요금 확인</span></a>
+        <a href="tel:01053902428"><b>전화 문의</b><span>010-5390-2428</span></a>
+        <a href="https://m.place.naver.com/accommodation/2012728219/home" target="_blank" rel="noopener"><b>네이버 플레이스</b><span>사진 · 리뷰 · 위치</span></a>
+        <a href="https://map.naver.com/p/entry/place/2012728219" target="_blank" rel="noopener"><b>오시는 길</b><span>서울 종로 명륜1가</span></a>
+      </div>
+      <p class="small"><a href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener" style="color:var(--steel);border-bottom:1px solid var(--line)">네이버 예약에서 날짜 확인하기 ↗</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <h2>서울의 하루가, 대문 안에서 느려집니다</h2>
+  <p>서울 종로구 성균관로16길 9, 1층. 정우당에서 기다리겠습니다.</p>
+  <a class="btn light" href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener">네이버에서 예약하기</a>
+</section>
+
+<footer>
+  <span>정우당 · 서울 종로구 성균관로16길 9, 1층 · 010-5390-2428</span>
+  <span>데이런 리뉴얼 시안</span>
+</footer>
+
+<div class="mbar">
+  <a href="tel:01053902428">전화 문의</a>
+  <a class="go" href="https://m.booking.naver.com/booking/3/bizes/1599393/items/7452830" target="_blank" rel="noopener">네이버 예약</a>
+</div>
+
+<div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="정우당 소개 영상" aria-hidden="true">
+  <div class="bd" data-close></div>
+  <div class="box">
+    <button class="x" type="button" data-close aria-label="영상 닫기">×</button>
+    <div class="fm">
+      <iframe id="viframe" src="" title="정우당 소개 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <a class="ol" href="https://www.youtube.com/shorts/-rZYHMkaESY" target="_blank" rel="noopener">YouTube에서 열기 ↗</a>
+  </div>
+</div>
+
+<script>
+const h=document.getElementById('top');
+addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>80));
+
+(function(){
+  const m=document.getElementById('vmodal');
+  const vf=document.getElementById('viframe');
+  const SRC='https://www.youtube.com/embed/-rZYHMkaESY?autoplay=1&playsinline=1&rel=0';
+  const xbtn=m.querySelector('.x');
+  let last=null;
+  function open(e){
+    if(e) e.preventDefault();
+    last=document.activeElement;
+    vf.src=SRC;
+    m.classList.add('on');
+    m.setAttribute('aria-hidden','false');
+    document.body.classList.add('vlock');
+    xbtn.focus();
+  }
+  function close(){
+    if(!m.classList.contains('on')) return;
+    m.classList.remove('on');
+    m.setAttribute('aria-hidden','true');
+    vf.removeAttribute('src');
+    document.body.classList.remove('vlock');
+    if(last && last.focus) last.focus();
+  }
+  document.querySelectorAll('[data-video]').forEach(el=>{
+    el.addEventListener('click',open);
+    el.addEventListener('keydown',ev=>{ if(ev.key==='Enter'||ev.key===' '){ open(ev); } });
+  });
+  m.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',close));
+  document.addEventListener('keydown',ev=>{ if(ev.key==='Escape'||ev.key==='Esc') close(); });
+})();
+</script>
+</body>
+</html>
