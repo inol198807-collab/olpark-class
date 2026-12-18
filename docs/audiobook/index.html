@@ -3,176 +3,214 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>데이런 오디오북 스튜디오 — 원고 주시면, 오디오북으로 납품합니다</title>
-<meta name="description" content="출판사·1인 출판사 전용 오디오북 제작. 대본 교정, 성우 톤 낭독, 서점 유통 규격(−16 LUFS) 마스터링까지 챕터별 MP3로 납품합니다. 5시간 책 49만 원 · 테스트 파일럿 1시간 9만 원 · 3권 묶음 시간당 8만 원. 원고 앞 1~2쪽으로 3분 무료 샘플.">
-<meta property="og:title" content="데이런 오디오북 스튜디오 — 원고 주시면, 오디오북으로 납품합니다">
-<meta property="og:description" content="5시간 책 49만 원 (성우 녹음 250만 원 대비 80% 절감). 테스트 파일럿 1시간 9만 원. 원고 앞 1~2쪽으로 3분 무료 샘플.">
+<title>데이런 오디오북 스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원</title>
+<meta name="description" content="출판사·1인 출판사 전용 오디오북 제작. 대본 교정, 성우 톤 낭독, 서점 유통 규격(−16 LUFS) 마스터링까지 챕터별 MP3로 납품합니다. 5시간 책 49만 원(성우 녹음 250만 원 대비 80% 절감) · 테스트 파일럿 1시간 9만 원 · 계약 시 홍보 릴스 3편 무상. 원고 앞 1~2쪽으로 3분 무료 샘플.">
+<meta property="og:title" content="데이런 오디오북 스튜디오 — 성우 녹음 250만 원, 출판사 특가 49만 원">
+<meta property="og:description" content="5시간 책 49만 원 (성우 녹음 250만 원 대비 80% 절감). 테스트 파일럿 1시간 9만 원. 계약 시 홍보 릴스 3편 무상. 원고 앞 1~2쪽으로 3분 무료 샘플.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://inol198807-collab.github.io/olpark-class/audiobook/img/desk-record.jpg">
-<meta name="theme-color" content="#FAFAF8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231E1E1C'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='600' fill='%23FAFAF8' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#FAFAF7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161614'/%3E%3Ctext x='32' y='44' font-family='Pretendard,Arial,sans-serif' font-size='34' font-weight='800' fill='%23FAFAF7' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
-  --bg:#FAFAF8;
+  --bg:#FAFAF7;
   --surface:#FFFFFF;
-  --tint:#F2F0EA;
-  --tint-2:#ECEAE3;
-  --ink:#1B1B19;
-  --ink-2:#3C3B36;
-  --muted:#73716A;
-  --faint:#9B988F;
-  --line:#E4E1D9;
-  --line-2:#EDEAE3;
-  --line-strong:#D5D1C7;
-  --accent:#1E5B45;
-  --dark:#161614;
-  --serif:"Noto Serif KR","Noto Serif CJK KR",Georgia,"Times New Roman",serif;
-  --sans:"Noto Sans KR","Noto Sans CJK KR","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --tint:#F3F1EA;
+  --tint-2:#ECE9E0;
+  --ink:#161614;
+  --ink-2:#35342F;
+  --body:#55534C;
+  --muted:#6E6C64;
+  --faint:#9C998F;
+  --line:#E5E2D9;
+  --line-2:#EEEAE3;
+  --line-strong:#D6D2C8;
+  --accent:#0E6B4C;
+  --accent-deep:#0A4E38;
+  --accent-soft:#E9F3EE;
+  --accent-soft-2:#D2E9DD;
+  --accent-line:#C2DECF;
+  --dark:#131311;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
   --maxw:1160px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere;overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;letter-spacing:-.012em;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
-::selection{background:#1B1B19;color:#FAFAF8}
+::selection{background:#161614;color:#FAFAF7}
 .wrap{position:relative;width:min(100% - 64px,var(--maxw));margin:0 auto}
 @media (max-width:720px){.wrap{width:calc(100% - 40px)}}
-h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.03em;line-height:1.2;text-wrap:balance}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.2;text-wrap:balance}
 p{margin:0}
 button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.br-m{display:none}
+.nw{white-space:nowrap}
 
 /* ---------- shared ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 26px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:#FAFAF8;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
-.btn:hover{background:#35342F;border-color:#35342F}
-.btn-ar{font-weight:400;transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#FAFAF7;font-size:15.5px;font-weight:700;letter-spacing:-.015em;line-height:1;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn:hover{background:#2E2D29;border-color:#2E2D29}
+.btn-ar{font-weight:500;transition:transform .2s}
 .btn:hover .btn-ar{transform:translateX(3px)}
-.btn-lg{height:58px;padding:0 32px;border-radius:10px;font-size:16px}
+.btn-lg{height:58px;padding:0 32px;border-radius:12px;font-size:16.5px}
 .btn-full{width:100%}
 .btn-line{background:transparent;color:var(--ink);border-color:var(--line-strong)}
 .btn-line:hover{background:transparent;border-color:var(--ink)}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--muted)}
-.eyebrow-light{color:rgba(250,250,248,.52)}
-h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spacing:-.035em}
-.sec{padding:clamp(72px,7.2vw,104px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.11em;color:var(--accent)}
+.eyebrow::before{content:"";width:18px;height:1.5px;border-radius:2px;background:currentColor;opacity:.6}
+.eyebrow-light{color:#7FCBAA}
+h2{margin-top:14px;font-size:clamp(27px,3.25vw,44px);line-height:1.22;letter-spacing:-.035em}
+.h2-em{font-style:normal;color:var(--accent);background:linear-gradient(180deg,transparent 64%,var(--accent-soft-2) 64%,var(--accent-soft-2) 94%,transparent 94%);padding:0 .03em;margin:0 -.03em}
+.sec{padding:clamp(64px,7vw,100px) 0}
 .sec-white{background:var(--surface);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
-.sec-head{max-width:760px;margin-bottom:clamp(36px,4vw,56px)}
+.sec-head{max-width:800px;margin-bottom:clamp(32px,3.8vw,52px)}
+.sec-lead{margin-top:16px;font-size:16.5px;line-height:1.68;color:var(--body);max-width:40em}
 
 /* ---------- header ---------- */
-.top{position:sticky;top:0;z-index:60;background:rgba(250,250,248,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:60;background:rgba(250,250,247,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .brand{display:flex;align-items:baseline;gap:12px;min-width:0}
-.brand b{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:-.02em}
-.brand span{font-size:11.5px;letter-spacing:.08em;color:var(--muted);padding-left:12px;border-left:1px solid var(--line-strong);white-space:nowrap}
+.brand b{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.brand span{font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--muted);padding-left:12px;border-left:1px solid var(--line-strong);white-space:nowrap}
 .nav{display:flex;align-items:center;gap:28px}
-.nav a{font-size:14px;color:var(--ink-2);transition:color .2s}
+.nav a{font-size:14.5px;font-weight:500;color:var(--ink-2);transition:color .2s;white-space:nowrap}
 .nav a:hover{color:var(--ink)}
-.nav a.nav-cta{display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:999px;background:var(--ink);color:#FAFAF8;font-weight:600;font-size:13.5px;transition:background .2s}
-.nav a.nav-cta:hover{background:#35342F}
-@media (max-width:620px){
+.nav a.nav-cta{display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:999px;background:var(--ink);color:#FAFAF7;font-weight:700;font-size:13.5px;transition:background .2s}
+.nav a.nav-cta:hover{background:#2E2D29}
+@media (max-width:640px){
   .brand span{display:none}
   .nav{gap:16px}
-  .nav a{font-size:13px}
-  .nav a.nav-cta{padding:0 14px}
+  .nav a{font-size:13.5px}
+  .nav a.nav-cta{padding:0 14px;font-size:13px}
+  .nav a.nav-plain-hide{display:none}
 }
 
 /* ---------- hero ---------- */
-.hero{padding:clamp(52px,5.6vw,88px) 0 clamp(64px,7vw,104px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(40px,6vw,88px);align-items:center}
-.hero h1{font-size:clamp(44px,5.6vw,82px);line-height:1.1;letter-spacing:-.045em}
-.hero-sub{margin-top:28px;font-size:clamp(15px,1.25vw,17.5px);line-height:1.7;color:var(--muted);max-width:40em}
-.hero-fact{margin-top:20px;font-size:14.5px;line-height:1.65;color:var(--ink-2);letter-spacing:-.01em}
-.hero-fact b{font-weight:700;color:var(--ink)}
-.hero .btn{margin-top:30px}
-.hero-visual{width:100%;max-width:520px;justify-self:end}
-.stage{position:relative;display:grid;place-items:center;height:clamp(340px,33vw,462px);background:radial-gradient(120% 95% at 50% 0%,#F7F5F0 0%,#EDEAE2 68%,#E5E1D6 100%);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(27,27,25,.04)}
-.stage-tag{position:absolute;top:20px;left:24px;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--muted)}
-.book{position:relative;z-index:0;width:clamp(196px,18.5vw,248px);aspect-ratio:2/3;background:linear-gradient(155deg,#263D32 0%,#1D3027 55%,#16241D 100%);color:#F3F0E8;border-radius:3px 6px 6px 3px;padding:26px 24px 22px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-1.5deg);box-shadow:-16px 30px 46px -24px rgba(20,28,23,.55)}
-.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.07) 55%,rgba(0,0,0,.05));border-radius:3px 0 0 3px}
+.hero{padding:clamp(44px,4.8vw,72px) 0 clamp(60px,6vw,88px);background:radial-gradient(52% 48% at 88% 4%,rgba(14,107,76,.06),transparent 72%),var(--bg)}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px 0 5px;border-radius:999px;background:var(--accent-soft);border:1px solid var(--accent-line);color:var(--accent-deep);font-size:14px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.hero-badge b{display:inline-flex;align-items:center;height:29px;padding:0 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:0}
+.hero-badge i{flex:none;width:3px;height:3px;border-radius:50%;background:var(--accent);opacity:.55}
+.hero h1{margin-top:clamp(20px,2.2vw,28px);font-size:clamp(30px,4.5vw,65px);font-weight:800;line-height:1.17;letter-spacing:-.042em}
+.hero h1 .hl{display:block}
+.h1-old{color:#9D9A90;font-weight:700;text-decoration:line-through;text-decoration-thickness:.055em;text-decoration-color:#B8B4A9}
+.h1-em{font-style:normal;color:var(--accent);background:linear-gradient(180deg,transparent 64%,var(--accent-soft-2) 64%,var(--accent-soft-2) 94%,transparent 94%);padding:0 .03em;margin:0 -.03em}
+.hero-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,4.6vw,64px);align-items:center;margin-top:clamp(26px,3vw,40px)}
+.hero-sub{font-size:clamp(15.5px,1.22vw,17px);line-height:1.68;color:var(--body);max-width:40em}
+.hero-checks{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.hero-checks li{display:flex;align-items:flex-start;gap:10px;font-size:16.5px;font-weight:700;letter-spacing:-.025em;line-height:1.45;color:var(--ink)}
+.hero-checks .ck{flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center}
+.hero-checks .ck svg{display:block}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
+.hero-cta .btn{height:58px;padding:0 34px;border-radius:12px;font-size:17px}
+.hero-cta-note{font-size:13.5px;color:var(--muted);line-height:1.5}
+.hero-visual{width:100%;max-width:440px;justify-self:end}
+.stage{position:relative;display:grid;place-items:center;height:clamp(310px,28.5vw,380px);background:radial-gradient(120% 95% at 50% 0%,#F7F5F0 0%,#ECEAE1 68%,#E3DFD4 100%);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(27,27,25,.045)}
+.stage-tag{position:absolute;top:20px;left:24px;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.book{position:relative;z-index:0;width:clamp(164px,14.8vw,200px);aspect-ratio:2/3;background:linear-gradient(155deg,#264033 0%,#1C3127 55%,#14241C 100%);color:#F3F0E8;border-radius:3px 6px 6px 3px;padding:24px 22px 20px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-1.5deg);box-shadow:-16px 30px 46px -24px rgba(20,28,23,.55)}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:11px;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(255,255,255,.07) 55%,rgba(0,0,0,.05));border-radius:3px 0 0 3px}
 .book::after{content:"";position:absolute;z-index:-1;right:-5px;top:4px;bottom:4px;width:5px;background:linear-gradient(90deg,#DDD8CA,#F4F1E9 60%,#CFC9BA);border-radius:0 3px 3px 0;box-shadow:2px 4px 10px rgba(0,0,0,.12)}
-.book-k{font-size:9.5px;letter-spacing:.16em;color:rgba(243,240,232,.6)}
-.book strong{font-family:var(--serif);font-size:clamp(26px,2.5vw,34px);font-weight:600;line-height:1.35;letter-spacing:-.03em}
-.book-f{font-size:8px;letter-spacing:.22em;color:rgba(243,240,232,.48)}
-.listen{display:flex;align-items:center;gap:16px;margin-top:20px;padding:14px 20px 14px 14px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
-.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:#FAFAF8;display:grid;place-items:center;transition:transform .15s,background .2s}
+.book-k{font-size:9.5px;font-weight:600;letter-spacing:.15em;color:rgba(243,240,232,.6)}
+.book strong{font-size:clamp(24px,2.15vw,30px);font-weight:800;line-height:1.3;letter-spacing:-.04em}
+.book-f{font-size:8px;font-weight:500;letter-spacing:.18em;color:rgba(243,240,232,.48)}
+.listen{display:flex;align-items:center;gap:16px;margin-top:16px;padding:14px 20px 14px 14px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:#FAFAF7;display:grid;place-items:center;transition:transform .15s,background .2s}
 .play:hover{transform:scale(1.04)}
 .play .ic-pause{display:none}
 .play.is-playing .ic-play{display:none}
 .play.is-playing .ic-pause{display:block}
 .listen-mid{flex:1;min-width:0}
-.listen-k{display:block;font-size:12.5px;font-weight:500;color:var(--muted);line-height:1.4}
+.listen-k{display:block;font-size:13px;font-weight:600;color:var(--ink-2);line-height:1.4}
 .listen-k i{font-style:normal;color:var(--faint);margin:0 3px}
 .bar{height:3px;border-radius:99px;background:var(--tint-2);overflow:hidden;margin-top:9px}
 .bar i{display:block;width:0;height:100%;background:var(--ink);border-radius:99px;transition:width .15s linear}
-.time{flex:none;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:0}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr;gap:44px}
-  .hero-sub{max-width:none}
-  .hero-visual{justify-self:center;max-width:520px}
+.time{flex:none;font-size:12px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:0}
+@media (max-width:960px){
+  .hero-body{grid-template-columns:1fr;gap:36px}
+  .hero-visual{justify-self:start;max-width:440px}
+  .hero-checks li{font-size:16px}
 }
-@media (max-width:480px){
-  .hero h1{font-size:40px}
-  .hero .btn{width:100%;padding:0 20px;font-size:15px}
-  .stage{height:336px;border-radius:20px;padding-top:30px}
+@media (max-width:720px){
+  .br-d{display:none}
+  .br-m{display:inline}
+  .hero-badge{height:34px;padding:0 12px 0 4px;gap:8px;font-size:12px}
+  .hero-badge b{height:26px;padding:0 10px;font-size:11.5px}
+  .hero h1{font-size:clamp(28px,8vw,34px);line-height:1.2}
+  .hero-checks{margin-top:20px}
+  .hero-checks li{font-size:15px;gap:9px}
+  .hero-checks .ck{width:20px;height:20px}
+  .hero-cta{margin-top:24px}
+  .hero-cta .btn{width:100%;padding:0 20px;font-size:16px;height:56px}
+  .hero-visual{max-width:none}
+  .stage{height:300px;border-radius:20px}
   .stage-tag{top:16px;left:20px}
-  .book{width:182px;padding:22px 20px 18px}
-  .listen{padding:12px 14px 12px 12px;gap:12px}
-  .play{width:46px;height:46px}
+  .book{width:160px;padding:20px 18px 16px}
 }
 
 /* ---------- 01 quote ---------- */
 .sec-quote{background:var(--surface);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);text-align:center}
-.quote-in{max-width:960px}
-.seg{display:inline-flex;gap:6px;padding:5px;margin-top:36px;background:var(--tint);border-radius:999px}
-.seg button{border:0;background:transparent;height:42px;padding:0 24px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
+.quote-in{max-width:1000px}
+.seg{display:inline-flex;gap:5px;padding:5px;margin-top:clamp(26px,3vw,38px);background:var(--tint);border-radius:999px}
+.seg button{border:0;background:transparent;height:42px;padding:0 22px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.02em;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
 .seg button:hover{color:var(--ink)}
-.seg button.is-on{background:var(--ink);color:#FAFAF8}
+.seg button.is-on{background:var(--ink);color:#FAFAF7}
 .seg .seg-s{display:none}
-.versus{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(16px,3vw,44px);margin-top:clamp(34px,4vw,54px)}
-.vs-col{display:flex;flex-direction:column;align-items:center}
-.vs-k{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em}
-.vs-col.ours .vs-k{color:var(--ink)}
-.vs-num{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-top:10px;font-family:var(--serif);line-height:1}
-.vs-num strong{font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
-.vs-num span{font-size:clamp(16px,1.6vw,22px);font-weight:600}
-.vs-num.old strong{font-size:clamp(46px,5.2vw,70px);color:#A8A59C}
-.vs-num.old span{color:#A8A59C}
-.vs-num.old.sm{margin-top:4px}
-.vs-num.old.sm strong{font-size:clamp(26px,2.6vw,36px)}
-.vs-num.old.sm span{font-size:clamp(13px,1.2vw,16px)}
-.vs-k.sm{margin-top:14px}
-.vs-col.ours .vs-num strong{font-size:clamp(76px,8.4vw,122px);color:var(--ink)}
-.vs-col.ours .vs-num span{color:var(--ink-2)}
-.vs-arrow{font-family:var(--serif);font-size:clamp(22px,2.4vw,34px);color:#BDB9AF;padding-top:22px}
-.vs-sub{margin-top:22px;font-size:15px;color:var(--muted)}
-.vs-sub b{color:var(--accent);font-weight:700}
-.fine{margin-top:14px;font-size:12px;color:var(--faint);line-height:1.65}
+.versus-panel{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.18fr);align-items:center;gap:clamp(18px,2.8vw,40px);margin-top:clamp(26px,3vw,42px);padding:clamp(28px,3.4vw,46px) clamp(22px,3.4vw,48px);background:linear-gradient(180deg,#fff 0%,#FCFBF7 100%);border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 60px -48px rgba(22,22,20,.28)}
+.vs-old{display:flex;flex-direction:column;gap:16px;align-items:center}
+.vs-item{display:flex;flex-direction:column;align-items:center}
+.vs-k{font-size:13.5px;font-weight:700;color:var(--muted);letter-spacing:-.01em}
+.vs-num{display:flex;align-items:baseline;justify-content:center;gap:6px;margin-top:6px;line-height:1;font-variant-numeric:tabular-nums}
+.vs-num strong{font-weight:800;letter-spacing:-.045em}
+.vs-num span{font-weight:700}
+.vs-num.old s{display:inline-flex;align-items:baseline;gap:5px;text-decoration:line-through;text-decoration-thickness:.07em;text-decoration-color:#B9B5AA;color:#A5A298}
+.vs-num.old strong{font-size:clamp(34px,3.7vw,54px)}
+.vs-num.old span{font-size:clamp(14px,1.3vw,18px)}
+.vs-num.old.sm strong{font-size:clamp(26px,2.7vw,40px)}
+.vs-num.old.sm span{font-size:clamp(12px,1.1vw,16px)}
+.vs-arrow{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:18px;font-weight:600;color:#A5A298;line-height:1}
+.vs-ours{display:flex;flex-direction:column;align-items:center;padding:6px 0}
+.vs-ours .vs-k{color:var(--accent);font-size:14.5px}
+.vs-num.ours-num{margin-top:8px;color:var(--ink)}
+.vs-num.ours-num strong{font-size:clamp(78px,8.4vw,118px);letter-spacing:-.055em}
+.vs-num.ours-num span{font-size:clamp(20px,1.9vw,27px)}
+.save-pill{display:inline-flex;align-items:center;justify-content:center;margin-top:14px;padding:10px 20px;border-radius:999px;background:var(--accent);color:#fff;font-size:clamp(14.5px,1.25vw,17px);font-weight:700;letter-spacing:-.02em;line-height:1.2;white-space:nowrap;box-shadow:0 14px 24px -16px rgba(14,107,76,.7)}
+.vs-sub{margin-top:22px;font-size:15px;color:var(--muted);line-height:1.6}
+.fine{margin-top:12px;font-size:12.5px;color:var(--faint);line-height:1.65}
 .swap{animation:swap .28s ease}
 @keyframes swap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media (max-width:680px){
-  .seg{display:grid;grid-template-columns:repeat(2,1fr);width:100%;max-width:420px;border-radius:20px;margin-top:28px}
-  .seg button{padding:0 8px}
-  .versus{grid-template-columns:1fr;gap:6px;margin-top:32px}
-  .vs-arrow{transform:rotate(90deg);padding-top:0;margin:2px 0}
-  .vs-num.old strong{font-size:42px}
-  .vs-num.old.sm strong{font-size:26px}
-  .vs-col.ours .vs-num strong{font-size:84px}
+@media (max-width:720px){
+  .seg{display:grid;grid-template-columns:repeat(2,1fr);width:100%;max-width:420px;border-radius:20px;margin-top:24px}
+  .seg button{padding:0 8px;font-size:13.5px;height:40px}
   .seg .seg-l{display:none}
   .seg .seg-s{display:inline}
+  .versus-panel{grid-template-columns:1fr;gap:14px;padding:22px 16px 24px;border-radius:20px}
+  .vs-old{flex-direction:row;justify-content:center;align-items:flex-start;gap:22px}
+  .vs-num.old strong{font-size:27px}
+  .vs-num.old span{font-size:13px}
+  .vs-num.old.sm strong{font-size:23px}
+  .vs-num.old.sm span{font-size:12px}
+  .vs-arrow{transform:rotate(90deg);width:34px;height:34px;font-size:14px;margin:0 auto}
+  .vs-num.ours-num strong{font-size:82px}
+  .vs-num.ours-num span{font-size:22px}
+  .save-pill{padding:9px 16px;font-size:14.5px}
+  .vs-sub{font-size:14px;margin-top:18px}
 }
 
 /* ---------- 02 deliverables ---------- */
 .cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.dcard{display:flex;flex-direction:column;min-height:252px;padding:32px 32px 36px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
-.dnum{font-family:var(--serif);font-size:15px;font-weight:600;color:var(--faint);letter-spacing:.04em}
-.dcard h3{margin-top:auto;font-size:clamp(20px,1.8vw,24px);line-height:1.35;letter-spacing:-.025em}
-.dcard p{margin-top:10px;font-size:14.5px;line-height:1.65;color:var(--muted);min-height:3.3em}
-.tonebar{display:flex;align-items:center;gap:18px;margin-top:24px;padding:12px 18px 12px 26px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
-.tb-k{flex:none;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--muted)}
+.dcard{display:flex;flex-direction:column;min-height:268px;padding:30px 30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+.dcard-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:auto;min-height:30px}
+.dnum{font-size:14px;font-weight:700;color:var(--faint);letter-spacing:.04em}
+.gift-badge{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
+.dcard h3{margin-top:22px;font-size:clamp(19px,1.72vw,23px);font-weight:800;line-height:1.35;letter-spacing:-.03em}
+.dcard p{margin-top:10px;font-size:14.5px;line-height:1.65;color:var(--body)}
+.dcard-gift{background:linear-gradient(180deg,#F2F8F4 0%,#E8F3EE 100%);border-color:var(--accent-line)}
+.dcard-gift p{color:#3D5B4D}
+.tonebar{display:flex;align-items:center;gap:18px;margin-top:24px;padding:12px 18px 12px 24px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.tb-k{flex:none;font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
 .tb-tabs{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .tb-tab{border:0;background:transparent;height:38px;padding:0 14px;border-radius:999px;font-size:13.5px;font-weight:500;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
 .tb-tab:hover{color:var(--ink)}
@@ -182,12 +220,12 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .tb-bar{flex:1;min-width:70px;margin-top:0}
 @media (max-width:860px){
   .cards3{grid-template-columns:1fr}
-  .dcard{min-height:0;padding:26px 26px 30px}
+  .dcard{min-height:0;padding:24px 24px 28px}
+  .dcard-top{margin-bottom:0}
   .dcard h3{margin-top:18px}
-  .dcard p{min-height:0}
 }
 @media (max-width:760px){
-  .tonebar{flex-wrap:wrap;gap:10px;padding:16px 18px}
+  .tonebar{flex-wrap:wrap;gap:10px;padding:16px 16px}
   .tb-k{width:100%}
   .tb-tabs{width:100%;gap:2px}
   .tb-tab{padding:0 12px;font-size:13px}
@@ -197,77 +235,83 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 
 /* ---------- 03 pricing ---------- */
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.plan{display:flex;flex-direction:column;padding:34px 32px 36px;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.plan{display:flex;flex-direction:column;padding:30px 30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
 .plan:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:0 24px 40px -30px rgba(27,27,25,.32)}
-.plan-name{font-size:15px;font-weight:600;color:var(--muted)}
-.plan-badge{display:inline-block;margin-left:6px;padding:3px 9px;border-radius:999px;background:rgba(250,250,248,.16);color:#FAFAF8;font-size:10.5px;font-weight:700;letter-spacing:.08em;vertical-align:2px}
-.plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;margin-top:26px;font-family:var(--serif);line-height:1}
-.plan-price strong{font-size:clamp(40px,4vw,54px);font-weight:600;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.plan-price span{font-size:18px;font-weight:600}
-.plan-price em{margin-left:2px;font-family:var(--sans);font-style:normal;font-size:13px;font-weight:500;color:var(--muted)}
-.plan-feat .plan-price em{color:rgba(250,250,248,.62)}
-.plan-price s{margin-left:8px;font-family:var(--sans);font-size:13px;color:var(--faint);text-decoration:line-through}
-.plan-note{margin-top:18px;font-size:14px;color:var(--muted);line-height:1.55}
-.plan-feat{background:var(--ink);border-color:var(--ink);color:#FAFAF8}
-.plan-feat .plan-name{color:rgba(250,250,248,.62)}
-.plan-feat .plan-note{color:rgba(250,250,248,.72)}
-.plan-feat .plan-price s{color:rgba(250,250,248,.42)}
+.plan-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.plan-name{font-size:15px;font-weight:700;color:var(--ink-2);letter-spacing:-.02em}
+.plan-badge{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;background:var(--tint);color:var(--ink-2);font-size:11.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.plan-badge-deal{background:var(--accent-soft);color:var(--accent-deep)}
+.plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 5px;margin-top:24px;line-height:1}
+.plan-price strong{font-size:clamp(40px,3.7vw,52px);font-weight:800;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.plan-price span{font-size:18px;font-weight:700}
+.plan-price em{margin-left:2px;font-style:normal;font-size:14px;font-weight:600;color:var(--muted)}
+.plan-price s{margin-left:8px;font-size:13px;font-weight:600;color:var(--faint);text-decoration:line-through;text-decoration-thickness:1.5px}
+.plan-note{margin-top:18px;font-size:14px;line-height:1.6;color:var(--body)}
+.plan-note b{display:block;font-size:15px;font-weight:700;letter-spacing:-.025em;line-height:1.5;color:var(--ink)}
+.plan-note span{display:block;margin-top:6px}
+.plan-feat{background:var(--ink);border-color:var(--ink);color:#FAFAF7}
+.plan-feat .plan-name{color:rgba(250,250,247,.72)}
+.plan-feat .plan-badge{background:#FAFAF7;color:var(--ink)}
+.plan-feat .plan-price em{color:rgba(250,250,247,.62)}
+.plan-feat .plan-price s{color:rgba(250,250,247,.42)}
+.plan-feat .plan-note{color:rgba(250,250,247,.68)}
+.plan-feat .plan-note b{color:#FFFFFF}
 .plan-feat:hover{border-color:var(--ink);box-shadow:0 28px 44px -26px rgba(27,27,25,.55)}
-.plans-fine{margin-top:24px;text-align:center;font-size:12.5px;color:var(--faint)}
+.plans-fine{margin-top:22px;text-align:center;font-size:12.5px;color:var(--faint);line-height:1.65}
 @media (max-width:820px){
   .plans{grid-template-columns:1fr;gap:12px}
-  .plan{padding:26px 24px 28px}
-  .plan-price{margin-top:16px}
-  .plan-note{margin-top:12px}
+  .plan{padding:24px 22px 26px}
+  .plan-price{margin-top:14px}
+  .plan-note{margin-top:14px}
 }
 
 /* ---------- 04 apply + faq ---------- */
-.apply{background:var(--dark);color:#FAFAF8;padding:clamp(72px,7.2vw,104px) 0 0}
-.apply-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(40px,6vw,88px);align-items:center}
-.apply h2{margin-top:16px;color:#FAFAF8}
-.apply-sub{margin-top:22px;font-size:15.5px;line-height:1.75;color:rgba(250,250,248,.66);max-width:28em}
-.apply-contact{margin-top:26px;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:14px;color:rgba(250,250,248,.42)}
-.apply-contact a{color:#FAFAF8;border-bottom:1px solid rgba(250,250,248,.3);padding-bottom:2px}
-.apply-contact a:hover{border-bottom-color:#FAFAF8}
-.apply-card{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(26px,3vw,36px)}
+.apply{background:var(--dark);color:#FAFAF7;padding:clamp(64px,7vw,100px) 0 0}
+.apply-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(36px,5.4vw,80px);align-items:center}
+.apply h2{margin-top:14px;color:#FAFAF7;font-size:clamp(26px,2.75vw,38px)}
+.apply-sub{margin-top:20px;font-size:15.5px;line-height:1.72;color:rgba(250,250,247,.66);max-width:28em}
+.apply-contact{margin-top:22px;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14.5px;color:rgba(250,250,247,.45)}
+.apply-contact a{color:#FAFAF7;border-bottom:1px solid rgba(250,250,247,.34);padding-bottom:2px}
+.apply-contact a:hover{border-bottom-color:#FAFAF7}
+.apply-card{background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(24px,2.8vw,34px)}
 .field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
-.field label{font-size:12px;font-weight:600;color:var(--muted)}
-.field input,.field select{width:100%;height:48px;padding:0 14px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font:inherit;font-size:14.5px;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
-.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2373716A' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.field label{font-size:12.5px;font-weight:700;color:var(--muted)}
+.field input,.field select{width:100%;height:48px;padding:0 14px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236E6C64' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
 .field input:focus,.field select:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(27,27,25,.08)}
 .field input::placeholder{color:#ABA8A0}
-.form .btn[type="submit"]{margin-top:8px}
+.form .btn[type="submit"]{margin-top:6px}
 .f-err{margin-top:12px;font-size:12.5px;font-weight:600;color:#B23A26}
 .f-result{margin-top:18px;padding-top:18px;border-top:1px dashed var(--line-strong)}
 .f-result-title{font-size:12.5px;font-weight:600;color:var(--ink)}
-.f-msg{margin:10px 0 0;padding:12px 14px;border-radius:8px;background:var(--tint);font-family:inherit;font-size:12.5px;line-height:1.65;color:var(--ink-2);white-space:pre-wrap;word-break:break-word}
+.f-msg{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--tint);font-family:inherit;font-size:12.5px;line-height:1.65;color:var(--ink-2);white-space:pre-wrap;word-break:break-word}
 .f-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .f-actions .btn{flex:1 1 auto;height:42px;padding:0 14px;font-size:13px}
 
-.faq-wrap{margin-top:clamp(40px,4vw,56px);padding:clamp(28px,3vw,38px) 0 clamp(38px,4vw,50px);border-top:1px solid rgba(250,250,248,.14)}
-.faq-h{margin:0 0 14px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;color:rgba(250,250,248,.52)}
-.faq-list{border-top:1px solid rgba(250,250,248,.14)}
-.faq-list details{border-bottom:1px solid rgba(250,250,248,.14)}
-.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:15.5px;font-weight:600;color:#FAFAF8;letter-spacing:-.015em;line-height:1.5}
+.faq-wrap{margin-top:clamp(36px,4vw,52px);padding:clamp(26px,3vw,36px) 0 clamp(36px,4vw,48px);border-top:1px solid rgba(250,250,247,.14)}
+.faq-h{margin:0 0 14px;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.12em;color:rgba(250,250,247,.52)}
+.faq-list{border-top:1px solid rgba(250,250,247,.14)}
+.faq-list details{border-bottom:1px solid rgba(250,250,247,.14)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:15.5px;font-weight:700;color:#FAFAF7;letter-spacing:-.02em;line-height:1.5}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary::after{content:"+";flex:none;font-family:var(--serif);font-size:20px;font-weight:400;color:rgba(250,250,248,.5);line-height:1}
+.faq-list summary::after{content:"+";flex:none;font-size:20px;font-weight:400;color:rgba(250,250,247,.5);line-height:1}
 .faq-list details[open] summary::after{content:"−"}
-.faq-list details p{padding:0 0 20px;font-size:14px;line-height:1.75;color:rgba(250,250,248,.66);max-width:46em}
+.faq-list details p{padding:0 0 20px;font-size:14px;line-height:1.75;color:rgba(250,250,247,.66);max-width:46em}
 @media (max-width:900px){
-  .apply-grid{grid-template-columns:1fr;gap:40px}
+  .apply-grid{grid-template-columns:1fr;gap:36px}
   .apply-sub{max-width:none}
 }
 
 /* ---------- footer ---------- */
-footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(250,250,248,.08)}
+footer{background:#0F0F0E;color:rgba(250,250,247,.5);border-top:1px solid rgba(250,250,247,.08)}
 .foot{display:flex;justify-content:space-between;align-items:flex-start;gap:18px 24px;flex-wrap:wrap;padding:26px 0 28px}
 .foot-info{min-width:0}
-.foot-brand{font-family:var(--serif);font-size:17px;font-weight:700;color:#FAFAF8;letter-spacing:-.02em}
-.foot-brand em{font-family:var(--sans);font-style:normal;font-size:11.5px;font-weight:400;color:rgba(250,250,248,.42);letter-spacing:.06em;margin-left:8px}
-.foot-biz{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:10px;font-size:12px;line-height:1.75;color:rgba(250,250,248,.5);letter-spacing:0}
-.foot-biz span:not(:last-child)::after{content:"·";margin:0 8px;color:rgba(250,250,248,.24)}
-.foot-biz a{color:rgba(250,250,248,.64);border-bottom:1px solid rgba(250,250,248,.18);padding-bottom:1px}
-.foot-biz a:hover{color:#FAFAF8;border-bottom-color:rgba(250,250,248,.5)}
+.foot-brand{font-size:17px;font-weight:800;color:#FAFAF7;letter-spacing:-.03em}
+.foot-brand em{font-style:normal;font-size:11.5px;font-weight:500;color:rgba(250,250,247,.42);letter-spacing:.05em;margin-left:8px}
+.foot-biz{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:10px;font-size:12px;line-height:1.75;color:rgba(250,250,247,.5);letter-spacing:0}
+.foot-biz span:not(:last-child)::after{content:"·";margin:0 8px;color:rgba(250,250,247,.24)}
+.foot-biz a{color:rgba(250,250,247,.64);border-bottom:1px solid rgba(250,250,247,.18);padding-bottom:1px}
+.foot-biz a:hover{color:#FAFAF7;border-bottom-color:rgba(250,250,247,.5)}
 .foot-copy{font-size:12px;white-space:nowrap}
 @media (max-width:560px){.foot-copy{white-space:normal}}
 </style>
@@ -280,8 +324,8 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       <b>데이런</b><span>오디오북 스튜디오</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
+      <a class="nav-plain-hide" href="#quote">견적 비교</a>
       <a href="#tones">낭독 샘플</a>
-      <a href="#pricing">요금</a>
       <a class="nav-cta" href="#apply">3분 샘플 신청</a>
     </nav>
   </div>
@@ -291,33 +335,49 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
 
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>원고 주시면,<br>오디오북으로 납품합니다.</h1>
-        <p class="hero-sub">성우 녹음 대신 음성합성·교정 디렉팅으로 단가를 낮췄습니다. 신간·구간 오디오북을 밀리의서재·교보·오디언·예스24 납품 규격(−16 LUFS)에 맞춰 챕터별 MP3로 보내드립니다.</p>
-        <p class="hero-fact"><b>5시간 책 49만 원</b> · 테스트 파일럿(1시간) 9만 원 · 3권 이상 시간당 8만 원 · 부가세 별도</p>
-        <a class="btn btn-lg" href="#apply">3분 무료 샘플 받기 <span class="btn-ar" aria-hidden="true">→</span></a>
+    <div class="wrap">
+      <div class="hero-head">
+        <span class="hero-badge"><b>출판사 런칭 특가</b><i aria-hidden="true"></i>성우 녹음 대비 80% 절감</span>
+        <h1>
+          <span class="hl">성우 녹음 <s class="h1-old"><span class="nw">250만 원</span></s> 오디오북,</span>
+          <span class="hl">출판사 특가 <em class="h1-em"><span class="nw">49만 원</span></em>에<br class="br-m"> 끝냅니다.</span>
+        </h1>
       </div>
 
-      <div class="hero-visual">
-        <div class="stage">
-          <span class="stage-tag">오디오북 납품 샘플</span>
-          <div class="book" aria-hidden="true">
-            <span class="book-k">에세이 · 원고 도입부</span>
-            <strong>저녁의<br>온도</strong>
-            <span class="book-f">5시간 12분 · 낭독 샘플</span>
+      <div class="hero-body">
+        <div class="hero-copy">
+          <p class="hero-sub">성우 녹음 대신 음성합성·교정 디렉팅으로 단가를 낮췄습니다. <span class="nw">밀리의서재·교보·오디언·예스24</span> <span class="nw">납품 규격</span> <span class="nw">(−16 LUFS)</span>에 맞춰 <span class="nw">챕터별 MP3로</span> 보내드립니다.</p>
+          <ul class="hero-checks">
+            <li><span class="ck" aria-hidden="true"><svg width="11" height="9" viewBox="0 0 11 9" fill="none"><path d="M1.2 4.6l2.7 2.8L9.8 1.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>3분 무료 샘플 먼저 청취</li>
+            <li><span class="ck" aria-hidden="true"><svg width="11" height="9" viewBox="0 0 11 9" fill="none"><path d="M1.2 4.6l2.7 2.8L9.8 1.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>밀리의서재·교보 유통 규격 완비</li>
+            <li><span class="ck" aria-hidden="true"><svg width="11" height="9" viewBox="0 0 11 9" fill="none"><path d="M1.2 4.6l2.7 2.8L9.8 1.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>계약 시 홍보용 릴스 3편 무상 제작</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn" href="#apply">3분 무료 샘플 받기 <span class="btn-ar" aria-hidden="true">→</span></a>
+            <span class="hero-cta-note">샘플 무료 · 원고 앞 1~2쪽이면 충분</span>
           </div>
         </div>
-        <div class="listen" id="heroPlayer">
-          <button class="play" id="heroPlay" type="button" aria-label="차분한 에세이 샘플 재생">
-            <svg class="ic-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.2 1.4v11.2L12.4 7z" fill="currentColor"/></svg>
-            <svg class="ic-pause" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.6" y="1" width="3" height="10" rx="1" fill="currentColor"/><rect x="7.4" y="1" width="3" height="10" rx="1" fill="currentColor"/></svg>
-          </button>
-          <div class="listen-mid">
-            <span class="listen-k">미리 듣기 <i>·</i> 차분한 에세이</span>
-            <div class="bar"><i id="heroBar"></i></div>
+
+        <div class="hero-visual">
+          <div class="stage">
+            <span class="stage-tag">오디오북 납품 샘플</span>
+            <div class="book" aria-hidden="true">
+              <span class="book-k">에세이 · 원고 도입부</span>
+              <strong>저녁의<br>온도</strong>
+              <span class="book-f">5시간 12분 · 낭독 샘플</span>
+            </div>
           </div>
-          <span class="time" id="heroTime">0:00 / 0:19</span>
+          <div class="listen" id="heroPlayer">
+            <button class="play" id="heroPlay" type="button" aria-label="차분한 에세이 샘플 재생">
+              <svg class="ic-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.2 1.4v11.2L12.4 7z" fill="currentColor"/></svg>
+              <svg class="ic-pause" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="1.6" y="1" width="3" height="10" rx="1" fill="currentColor"/><rect x="7.4" y="1" width="3" height="10" rx="1" fill="currentColor"/></svg>
+            </button>
+            <div class="listen-mid">
+              <span class="listen-k">미리 듣기 <i>·</i> 차분한 에세이</span>
+              <div class="bar"><i id="heroBar"></i></div>
+            </div>
+            <span class="time" id="heroTime">0:00 / 0:19</span>
+          </div>
         </div>
       </div>
     </div>
@@ -326,8 +386,8 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   <!-- ============ 01 QUOTE ============ -->
   <section class="sec sec-quote" id="quote">
     <div class="wrap quote-in">
-      <p class="eyebrow">01 — 견적</p>
-      <h2>5시간 책 오디오북, 49만 원입니다.</h2>
+      <p class="eyebrow">01 — 견적 비교</p>
+      <h2><span id="qBasisH">5시간 책 기준</span>,<br><em class="h2-em"><span id="qSaveH">201</span>만 원</em>을 아낍니다.</h2>
 
       <div class="seg" id="quoteSeg" role="group" aria-label="분량 선택">
         <button type="button" data-q="3" aria-pressed="false"><span class="seg-l">3시간 책 (30만)</span><span class="seg-s">3시간 책 · 30만</span></button>
@@ -336,22 +396,27 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
         <button type="button" data-q="bundle" aria-pressed="false"><span class="seg-l">3권 묶음 5시간×3 (120만)</span><span class="seg-s">3권 묶음 · 120만</span></button>
       </div>
 
-      <div class="versus" aria-live="polite">
-        <div class="vs-col">
-          <span class="vs-k">기존 성우 녹음</span>
-          <p class="vs-num old"><strong id="qOld">250</strong><span>만 원</span></p>
-          <span class="vs-k sm">기존 대행 견적</span>
-          <p class="vs-num old sm"><strong id="qAi">175</strong><span>만 원</span></p>
+      <div class="versus-panel" aria-live="polite">
+        <div class="vs-old">
+          <div class="vs-item">
+            <span class="vs-k">기존 성우 녹음</span>
+            <p class="vs-num old"><s><strong id="qOld">250</strong><span>만 원</span></s></p>
+          </div>
+          <div class="vs-item">
+            <span class="vs-k">기존 대행 견적</span>
+            <p class="vs-num old sm"><s><strong id="qAi">175</strong><span>만 원</span></s></p>
+          </div>
         </div>
         <span class="vs-arrow" aria-hidden="true">→</span>
-        <div class="vs-col ours">
-          <span class="vs-k">데이런</span>
-          <p class="vs-num"><strong id="qNew">49</strong><span>만 원</span></p>
+        <div class="vs-ours">
+          <span class="vs-k">데이런 출판사 특가</span>
+          <p class="vs-num ours-num"><strong id="qNew">49</strong><span>만 원</span></p>
+          <span class="save-pill" id="qSave">201만 원 절감 · 80% 혜택</span>
         </div>
       </div>
 
-      <p class="vs-sub"><span id="qBasis">5시간 책 기준</span> · <b id="qSave">201만 원 절감 (80%)</b> · <span id="qAiNote">기존 대행 175만 원 대비 1/3 이하</span></p>
-      <p class="fine">기존 성우 녹음은 1시간 50만 원 공개 시세 기준(5시간 250만 원) · 기존 대행 견적은 시간당 35만 원 기준(5시간 175만 원) · 모든 금액 부가세 별도</p>
+      <p class="vs-sub"><span id="qBasis">5시간 책 기준</span> · <span id="qAiNote">기존 대행 175만 원 대비 1/3 이하</span></p>
+      <p class="fine">성우 녹음 250만 원은 1시간 50만 원 공개 시세 기준 · 대행 175만 원은 시간당 35만 원 기준 · 모든 금액 부가세 별도</p>
     </div>
   </section>
 
@@ -359,25 +424,26 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   <section class="sec" id="deliver">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">02 — 납품물</p>
-        <h2>원고를 받으면 이렇게 납품합니다.</h2>
+        <p class="eyebrow">02 — 납품물 + 무상 혜택</p>
+        <h2>오디오북 하나 맡겼는데,<br class="br-d"> 신간 홍보 영상 3개까지.</h2>
+        <p class="sec-lead">계약하시면 릴스·쇼츠에 바로 올릴 수 있는 1분 하이라이트 클립 3개를 추가 비용 없이 만들어 드립니다.</p>
       </div>
 
       <div class="cards3">
         <article class="dcard">
-          <span class="dnum">01</span>
+          <div class="dcard-top"><span class="dnum">01</span></div>
           <h3>대본 교정 + 성우 톤 낭독</h3>
-          <p>숫자·영문·호흡까지 전수 교정한 낭독 대본으로 챕터별 MP3를 읽습니다. 문체는 그대로 둡니다.</p>
+          <p>숫자·영문·호흡까지 전수 교정한 낭독 대본으로 <span class="nw">챕터별 MP3를</span> 만듭니다. 문체는 그대로 둡니다.</p>
         </article>
         <article class="dcard">
-          <span class="dnum">02</span>
+          <div class="dcard-top"><span class="dnum">02</span></div>
           <h3>서점 유통 규격 마스터링</h3>
-          <p>−16 LUFS · 메타데이터 · 1회 무료 수정. 밀리의서재·교보·오디언·예스24 납품 형식에 맞춥니다.</p>
+          <p>−16 LUFS 마스터링·메타데이터·1회 무료 수정까지. 밀리의서재·교보·오디언·예스24 규격에 맞춥니다.</p>
         </article>
-        <article class="dcard">
-          <span class="dnum">03</span>
+        <article class="dcard dcard-gift">
+          <div class="dcard-top"><span class="dnum">03</span><span class="gift-badge">무상 제공</span></div>
           <h3>릴스·쇼츠 홍보 클립 3개</h3>
-          <p>계약 시 무상 제공. 신간 출간에 맞춰 올릴 1분 하이라이트 클립 3개.</p>
+          <p>계약하면 신간 홍보용 1분 하이라이트 클립 3개를 추가 비용 없이 제작해 드립니다.</p>
         </article>
       </div>
 
@@ -405,27 +471,37 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">03 — 요금</p>
-        <h2>요금은 세 가지입니다.</h2>
+        <h2>테스트 9만 원도,<br class="br-d"><br class="br-m">본 제작 맡기시면<br class="br-m"> 100% 차감됩니다.</h2>
+        <p class="sec-lead">가장 작은 단위부터 시작하세요. 테스트 비용은 본 제작 견적에서 전액 빼드립니다.</p>
       </div>
 
       <div class="plans">
         <a class="plan" href="#apply">
-          <span class="plan-name">테스트 파일럿 (1시간 분량)</span>
-          <span class="plan-price"><strong>9만</strong><span>원</span></span>
-          <span class="plan-note">본 제작 전환 시 전액 차감 · 품질 먼저 확인</span>
+          <div class="plan-head">
+            <span class="plan-name">테스트 파일럿</span>
+            <span class="plan-badge">1시간 분량</span>
+          </div>
+          <p class="plan-price"><strong>9만</strong><span>원</span><em>/ 1시간</em></p>
+          <p class="plan-note"><b>본 제작 시 100% 차감 · 실질 0원 테스트</b><span>품질을 먼저 확인하시고 결정하세요. 본 제작으로 넘어가면 테스트 비용은 견적에서 그대로 빼드립니다.</span></p>
         </a>
         <a class="plan plan-feat" href="#apply">
-          <span class="plan-name">단권 오디오북 <span class="plan-badge">BEST</span></span>
-          <span class="plan-price"><strong>10만</strong><span>원</span><em>/ 시간</em><s>정가 25만</s></span>
-          <span class="plan-note">5시간 책 기준 49만 원 · 성우 녹음 250만 원 대비 80% 절감 · 기존 대행 175만 원 대비 1/3 이하</span>
+          <div class="plan-head">
+            <span class="plan-name">단권 오디오북</span>
+            <span class="plan-badge">BEST</span>
+          </div>
+          <p class="plan-price"><strong>10만</strong><span>원</span><em>/ 시간</em><s>정가 25만</s></p>
+          <p class="plan-note"><b>정가 25만 → 60% 특별 할인</b><span>5시간 책 49만 원 · 성우 녹음 대비 80% 절감<br>기존 대행 175만 원 대비 1/3 이하</span></p>
         </a>
         <a class="plan" href="#apply">
-          <span class="plan-name">3권 이상 시리즈·구간 묶음</span>
-          <span class="plan-price"><strong>8만</strong><span>원</span><em>/ 시간</em></span>
-          <span class="plan-note">5시간 책 권당 40만 원 · 신간·구간 동시 납품</span>
+          <div class="plan-head">
+            <span class="plan-name">3권 이상 시리즈·구간 묶음</span>
+            <span class="plan-badge plan-badge-deal">최대 할인</span>
+          </div>
+          <p class="plan-price"><strong>8만</strong><span>원</span><em>/ 시간</em><s>정가 25만</s></p>
+          <p class="plan-note"><b>최대 할인 · 5시간 책 권당 40만 원</b><span>신간·구간 3권 이상을 함께 맡기면 시간당 8만 원입니다. 5시간 책 기준 단권보다 권당 9만 원 더 아낍니다.</span></p>
         </a>
       </div>
-      <p class="plans-fine">모든 금액 부가세 별도 · 전자세금계산서 발행 · 종이책은 그대로 두고 신간·구간 오디오북으로 추가 수익을 붙이는 견적입니다.</p>
+      <p class="plans-fine">모든 금액 부가세 별도 · 전자세금계산서 발행 · 종이책은 그대로 두고 <span class="nw">신간·구간</span> 오디오북으로 추가 수익을 붙이는 견적입니다.</p>
     </div>
   </section>
 
@@ -434,8 +510,8 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     <div class="wrap apply-grid">
       <div class="apply-copy">
         <p class="eyebrow eyebrow-light">04 — 샘플 신청</p>
-        <h2>원고 앞 1~2쪽으로<br>3분 샘플을 먼저 보내드립니다.</h2>
-        <p class="apply-sub">신간 원고 앞 1~2쪽을 보내주시면 영업일 48시간 안에 3분 MP3 샘플을 보내드립니다. 샘플은 무료입니다. 들어보시고 괜찮으면 테스트 파일럿(1시간 9만 원)부터 시작하시면 됩니다.</p>
+        <h2>원고 앞 1~2쪽이면,<br class="br-d"><br class="br-m">3분 샘플을 먼저 보내드립니다.</h2>
+        <p class="apply-sub">신간 원고 앞 1~2쪽을 보내주시면 영업일 48시간 안에 3분 MP3 샘플을 보내드립니다. 샘플은 무료입니다. 들어보시고 괜찮으면 테스트 파일럿(1시간 9만 원)부터 시작하세요.</p>
         <p class="apply-contact"><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></p>
       </div>
 
@@ -480,12 +556,16 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
           <p>먼저 3분 샘플을 들어보시고 판단하시면 됩니다. 문장을 짧게 끊고 호흡과 강조를 잡아 책 전체를 같은 톤으로 읽습니다. 샘플이 마음에 들지 않으시면 비용은 없습니다.</p>
         </details>
         <details>
+          <summary>홍보 클립 3개도 정말 무상인가요?</summary>
+          <p>네. 오디오북 본 제작을 계약하시면 릴스·쇼츠에 올릴 1분 하이라이트 클립 3개를 추가 비용 없이 만들어 드립니다. 납품하는 낭독 음원과 책 표지를 활용해 신간 홍보에 바로 쓰실 수 있습니다.</p>
+        </details>
+        <details>
           <summary>원고는 어떤 파일로 보내면 되나요?</summary>
           <p>한글·워드·PDF 모두 됩니다. 낭독용 대본 교정이 포함되어 있어 교정본이 없어도 원고 그대로 보내주시면 됩니다. 내용과 문체는 바꾸지 않고, 읽었을 때 걸리는 문장 길이와 숫자·약어·고유명사 발음만 다듬습니다.</p>
         </details>
         <details>
           <summary>서점 오디오북 유통 규격에 맞나요?</summary>
-          <p>−16 LUFS로 마스터링하고 제목·저자·챕터명 메타데이터를 넣어 챕터별 MP3로 납품합니다. 밀리의서재·교보문고·예스24·오디언 등 국내 유통사가 요구하는 형식에 맞춰 드립니다. 보내주신 원고는 제작 목적으로만 사용합니다.</p>
+          <p>−16 LUFS로 마스터링하고 제목·저자·챕터명 메타데이터를 넣어 챕터별 MP3로 납품합니다. <span class="nw">밀리의서재·교보·예스24·오디언</span> <span class="nw">납품 규격</span>에 맞추고, 보내주신 원고는 제작에만 사용합니다.</p>
         </details>
       </div>
     </div>
@@ -522,9 +602,10 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     '3': { old: 150, ai: 105, now: 30, basis: '3시간 책 기준', save: 120 },
     '5': { old: 250, ai: 175, now: 49, basis: '5시간 책 기준', save: 201 },
     '10': { old: 500, ai: 350, now: 95, basis: '10시간 책 기준', save: 405 },
-    'bundle': { old: 750, ai: 525, now: 120, basis: '5시간 책 3권 묶음(15시간) 기준', save: 630 }
+    'bundle': { old: 750, ai: 525, now: 120, basis: '3권 묶음(15시간) 기준', save: 630 }
   };
   var qOld = $('qOld'), qAi = $('qAi'), qNew = $('qNew'), qBasis = $('qBasis'), qSave = $('qSave'), qAiNote = $('qAiNote');
+  var qBasisH = $('qBasisH'), qSaveH = $('qSaveH');
   var segBtns = document.querySelectorAll('#quoteSeg button');
   function bump(el){
     el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap');
@@ -532,13 +613,16 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   function setQuote(key){
     var q = QUOTES[key];
     if (!q) return;
+    var pct = Math.round(q.save / q.old * 100);
     qOld.textContent = q.old;
     qAi.textContent = q.ai;
     qNew.textContent = q.now;
     qBasis.textContent = q.basis;
-    qSave.textContent = q.save + '만 원 절감 (' + Math.round(q.save / q.old * 100) + '%)';
+    qBasisH.textContent = q.basis;
+    qSaveH.textContent = q.save;
+    qSave.textContent = q.save + '만 원 절감 · ' + pct + '% 혜택';
     qAiNote.textContent = '기존 대행 ' + q.ai + '만 원 대비 ' + (q.ai / q.now >= 3 ? '1/3 이하' : '1/' + (q.ai / q.now).toFixed(1).replace(/\.0$/, '') + ' 수준');
-    bump(qOld); bump(qAi); bump(qNew);
+    bump(qOld); bump(qAi); bump(qNew); bump(qSave);
   }
   segBtns.forEach(function(btn){
     btn.addEventListener('click', function(){
