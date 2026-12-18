@@ -436,7 +436,7 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
         <p class="eyebrow eyebrow-light">04 — 샘플 신청</p>
         <h2>원고 앞 1~2쪽으로<br>3분 샘플을 먼저 보내드립니다.</h2>
         <p class="apply-sub">신간 원고 앞 1~2쪽을 보내주시면 영업일 48시간 안에 3분 MP3 샘플을 보내드립니다. 샘플은 무료입니다. 들어보시고 괜찮으면 테스트 파일럿(1시간 9만 원)부터 시작하시면 됩니다.</p>
-        <p class="apply-contact"><a href="tel:01023257844">010-2325-7844</a><span>·</span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></p>
+        <p class="apply-contact"><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></p>
       </div>
 
       <div class="apply-card">
@@ -447,7 +447,7 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
           </div>
           <div class="field">
             <label for="f-contact">연락처</label>
-            <input id="f-contact" type="text" name="contact" placeholder="전화번호 또는 이메일" autocomplete="off" required>
+            <input id="f-contact" type="text" name="contact" placeholder="이메일 주소" autocomplete="off" required>
           </div>
           <div class="field">
             <label for="f-tone">원하는 낭독 톤</label>
@@ -461,10 +461,9 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
           <button class="btn btn-full" type="submit">3분 샘플 신청하기</button>
           <p class="f-err" hidden>도서명과 연락처를 입력해 주세요.</p>
           <div class="f-result" hidden>
-            <p class="f-result-title">아래 버튼을 누르면 문자 또는 메일 앱으로 연결됩니다.</p>
+            <p class="f-result-title">아래 버튼을 누르면 메일 앱으로 연결됩니다. 내용을 복사해 보내셔도 됩니다.</p>
             <pre class="f-msg"></pre>
             <div class="f-actions">
-              <a class="btn f-sms" href="sms:01023257844">문자로 보내기</a>
               <a class="btn btn-line f-mail" href="mailto:dayirundayirun@gmail.com">메일로 보내기</a>
               <button class="btn btn-line js-copy" type="button">복사</button>
             </div>
@@ -498,7 +497,7 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     <div class="foot-info">
       <span class="foot-brand">데이런<em>오디오북 스튜디오</em></span>
       <p class="foot-biz">
-        <span>상호 데이런(DAYIRUN)</span><span>대표 이다솜</span><span>소재지 인천광역시 남동구</span><span>연락처 <a href="tel:01023257844">010-2325-7844</a></span><span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></span><span>전자세금계산서 발행</span>
+        <span>상호 데이런(DAYIRUN)</span><span>대표 이다솜</span><span>소재지 인천광역시 남동구</span><span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></span><span>전자세금계산서 발행</span>
       </p>
       <!-- 사업자등록번호·도로명 주소 확정되면 아래 한 줄을 풀어서 넣습니다.
       <p class="foot-biz"><span>사업자등록번호 000-00-00000</span><span>인천광역시 남동구 ○○로 00</span></p>
@@ -668,7 +667,6 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       err.hidden = true;
       var msg = buildMsg(data);
       form.querySelector('.f-msg').textContent = msg;
-      form.querySelector('.f-sms').setAttribute('href', 'sms:01023257844?body=' + encodeURIComponent(msg));
       form.querySelector('.f-mail').setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[신간 오디오북 3분 샘플 신청] ' + data.title) + '&body=' + encodeURIComponent(msg));
       res.hidden = false;
       try { res.scrollIntoView({behavior: 'smooth', block: 'nearest'}); } catch(_e){}
