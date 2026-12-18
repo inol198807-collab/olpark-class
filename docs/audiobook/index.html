@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>데이런 오디오북 스튜디오 — 종이책 원고를, 듣는 책으로</title>
-<meta name="description" content="종이책 원고를 듣는 책으로. 대본 교정부터 AI 성우 톤 낭독, 서점 규격 마스터링까지 직접 납품합니다. 원고 첫 3분 무료 샘플. 1시간 18만 원(첫 2건 특가) · 5시간 책 90만 원.">
-<meta property="og:title" content="데이런 오디오북 스튜디오 — 종이책 원고를, 듣는 책으로">
-<meta property="og:description" content="원고 첫 3분을 무료로 만들어 보내드립니다. 5시간 책 90만 원 · 1시간 18만 원.">
+<title>데이런 오디오북 스튜디오 — 원고 주시면, 오디오북으로 납품합니다</title>
+<meta name="description" content="출판사·1인 출판사 전용 오디오북 제작. 대본 교정, 성우 톤 낭독, 서점 유통 규격(−16 LUFS) 마스터링까지 챕터별 MP3로 납품합니다. 5시간 책 49만 원 · 테스트 파일럿 1시간 9만 원 · 3권 묶음 시간당 8만 원. 원고 앞 1~2쪽으로 3분 무료 샘플.">
+<meta property="og:title" content="데이런 오디오북 스튜디오 — 원고 주시면, 오디오북으로 납품합니다">
+<meta property="og:description" content="5시간 책 49만 원 (성우 녹음 250만 원 대비 80% 절감). 테스트 파일럿 1시간 9만 원. 원고 앞 1~2쪽으로 3분 무료 샘플.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://inol198807-collab.github.io/olpark-class/audiobook/img/desk-record.jpg">
 <meta name="theme-color" content="#FAFAF8">
@@ -58,7 +58,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--muted)}
 .eyebrow-light{color:rgba(250,250,248,.52)}
 h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spacing:-.035em}
-.sec{padding:clamp(76px,8vw,116px) 0}
+.sec{padding:clamp(72px,7.2vw,104px) 0}
 .sec-white{background:var(--surface);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
 .sec-head{max-width:760px;margin-bottom:clamp(36px,4vw,56px)}
 
@@ -85,7 +85,9 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(40px,6vw,88px);align-items:center}
 .hero h1{font-size:clamp(44px,5.6vw,82px);line-height:1.1;letter-spacing:-.045em}
 .hero-sub{margin-top:28px;font-size:clamp(15px,1.25vw,17.5px);line-height:1.7;color:var(--muted);max-width:40em}
-.hero .btn{margin-top:36px}
+.hero-fact{margin-top:20px;font-size:14.5px;line-height:1.65;color:var(--ink-2);letter-spacing:-.01em}
+.hero-fact b{font-weight:700;color:var(--ink)}
+.hero .btn{margin-top:30px}
 .hero-visual{width:100%;max-width:520px;justify-self:end}
 .stage{position:relative;display:grid;place-items:center;height:clamp(340px,33vw,462px);background:radial-gradient(120% 95% at 50% 0%,#F7F5F0 0%,#EDEAE2 68%,#E5E1D6 100%);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(27,27,25,.04)}
 .stage-tag{position:absolute;top:20px;left:24px;font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--muted)}
@@ -129,6 +131,7 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .seg button{border:0;background:transparent;height:42px;padding:0 24px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--muted);transition:background .2s,color .2s;white-space:nowrap}
 .seg button:hover{color:var(--ink)}
 .seg button.is-on{background:var(--ink);color:#FAFAF8}
+.seg .seg-s{display:none}
 .versus{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:clamp(16px,3vw,44px);margin-top:clamp(34px,4vw,54px)}
 .vs-col{display:flex;flex-direction:column;align-items:center}
 .vs-k{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em}
@@ -138,6 +141,10 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .vs-num span{font-size:clamp(16px,1.6vw,22px);font-weight:600}
 .vs-num.old strong{font-size:clamp(46px,5.2vw,70px);color:#A8A59C}
 .vs-num.old span{color:#A8A59C}
+.vs-num.old.sm{margin-top:4px}
+.vs-num.old.sm strong{font-size:clamp(26px,2.6vw,36px)}
+.vs-num.old.sm span{font-size:clamp(13px,1.2vw,16px)}
+.vs-k.sm{margin-top:14px}
 .vs-col.ours .vs-num strong{font-size:clamp(76px,8.4vw,122px);color:var(--ink)}
 .vs-col.ours .vs-num span{color:var(--ink-2)}
 .vs-arrow{font-family:var(--serif);font-size:clamp(22px,2.4vw,34px);color:#BDB9AF;padding-top:22px}
@@ -152,7 +159,10 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
   .versus{grid-template-columns:1fr;gap:6px;margin-top:32px}
   .vs-arrow{transform:rotate(90deg);padding-top:0;margin:2px 0}
   .vs-num.old strong{font-size:42px}
+  .vs-num.old.sm strong{font-size:26px}
   .vs-col.ours .vs-num strong{font-size:84px}
+  .seg .seg-l{display:none}
+  .seg .seg-s{display:inline}
 }
 
 /* ---------- 02 deliverables ---------- */
@@ -190,9 +200,12 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .plan{display:flex;flex-direction:column;padding:34px 32px 36px;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
 .plan:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:0 24px 40px -30px rgba(27,27,25,.32)}
 .plan-name{font-size:15px;font-weight:600;color:var(--muted)}
-.plan-price{display:flex;align-items:baseline;gap:6px;margin-top:26px;font-family:var(--serif);line-height:1}
+.plan-badge{display:inline-block;margin-left:6px;padding:3px 9px;border-radius:999px;background:rgba(250,250,248,.16);color:#FAFAF8;font-size:10.5px;font-weight:700;letter-spacing:.08em;vertical-align:2px}
+.plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;margin-top:26px;font-family:var(--serif);line-height:1}
 .plan-price strong{font-size:clamp(40px,4vw,54px);font-weight:600;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .plan-price span{font-size:18px;font-weight:600}
+.plan-price em{margin-left:2px;font-family:var(--sans);font-style:normal;font-size:13px;font-weight:500;color:var(--muted)}
+.plan-feat .plan-price em{color:rgba(250,250,248,.62)}
 .plan-price s{margin-left:8px;font-family:var(--sans);font-size:13px;color:var(--faint);text-decoration:line-through}
 .plan-note{margin-top:18px;font-size:14px;color:var(--muted);line-height:1.55}
 .plan-feat{background:var(--ink);border-color:var(--ink);color:#FAFAF8}
@@ -209,7 +222,7 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 }
 
 /* ---------- 04 apply + faq ---------- */
-.apply{background:var(--dark);color:#FAFAF8;padding:clamp(76px,8vw,116px) 0 0}
+.apply{background:var(--dark);color:#FAFAF8;padding:clamp(72px,7.2vw,104px) 0 0}
 .apply-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(40px,6vw,88px);align-items:center}
 .apply h2{margin-top:16px;color:#FAFAF8}
 .apply-sub{margin-top:22px;font-size:15.5px;line-height:1.75;color:rgba(250,250,248,.66);max-width:28em}
@@ -231,7 +244,7 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 .f-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .f-actions .btn{flex:1 1 auto;height:42px;padding:0 14px;font-size:13px}
 
-.faq-wrap{margin-top:clamp(56px,6vw,84px);padding:clamp(30px,3.5vw,44px) 0 clamp(44px,5vw,60px);border-top:1px solid rgba(250,250,248,.14)}
+.faq-wrap{margin-top:clamp(40px,4vw,56px);padding:clamp(28px,3vw,38px) 0 clamp(38px,4vw,50px);border-top:1px solid rgba(250,250,248,.14)}
 .faq-h{margin:0 0 14px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;color:rgba(250,250,248,.52)}
 .faq-list{border-top:1px solid rgba(250,250,248,.14)}
 .faq-list details{border-bottom:1px solid rgba(250,250,248,.14)}
@@ -247,10 +260,16 @@ h2{margin-top:16px;font-size:clamp(30px,3.4vw,46px);line-height:1.22;letter-spac
 
 /* ---------- footer ---------- */
 footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(250,250,248,.08)}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding:26px 0}
+.foot{display:flex;justify-content:space-between;align-items:flex-start;gap:18px 24px;flex-wrap:wrap;padding:26px 0 28px}
+.foot-info{min-width:0}
 .foot-brand{font-family:var(--serif);font-size:17px;font-weight:700;color:#FAFAF8;letter-spacing:-.02em}
 .foot-brand em{font-family:var(--sans);font-style:normal;font-size:11.5px;font-weight:400;color:rgba(250,250,248,.42);letter-spacing:.06em;margin-left:8px}
-.foot-copy{font-size:12px}
+.foot-biz{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:10px;font-size:12px;line-height:1.75;color:rgba(250,250,248,.5);letter-spacing:0}
+.foot-biz span:not(:last-child)::after{content:"·";margin:0 8px;color:rgba(250,250,248,.24)}
+.foot-biz a{color:rgba(250,250,248,.64);border-bottom:1px solid rgba(250,250,248,.18);padding-bottom:1px}
+.foot-biz a:hover{color:#FAFAF8;border-bottom-color:rgba(250,250,248,.5)}
+.foot-copy{font-size:12px;white-space:nowrap}
+@media (max-width:560px){.foot-copy{white-space:normal}}
 </style>
 </head>
 <body>
@@ -261,9 +280,9 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       <b>데이런</b><span>오디오북 스튜디오</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#tones">샘플 듣기</a>
+      <a href="#tones">낭독 샘플</a>
       <a href="#pricing">요금</a>
-      <a class="nav-cta" href="#apply">무료 신청</a>
+      <a class="nav-cta" href="#apply">3분 샘플 신청</a>
     </nav>
   </div>
 </header>
@@ -274,18 +293,19 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1>종이책 원고를,<br>듣는 책으로.</h1>
-        <p class="hero-sub">대본 교정부터 AI 성우 톤 낭독, 마스터링까지 직접 납품합니다.</p>
-        <a class="btn btn-lg" href="#apply">원고 첫 3분 무료 샘플 받기 <span class="btn-ar" aria-hidden="true">→</span></a>
+        <h1>원고 주시면,<br>오디오북으로 납품합니다.</h1>
+        <p class="hero-sub">성우 녹음 대신 음성합성·교정 디렉팅으로 단가를 낮췄습니다. 신간·구간 오디오북을 밀리의서재·교보·오디언·예스24 납품 규격(−16 LUFS)에 맞춰 챕터별 MP3로 보내드립니다.</p>
+        <p class="hero-fact"><b>5시간 책 49만 원</b> · 테스트 파일럿(1시간) 9만 원 · 3권 이상 시간당 8만 원 · 부가세 별도</p>
+        <a class="btn btn-lg" href="#apply">3분 무료 샘플 받기 <span class="btn-ar" aria-hidden="true">→</span></a>
       </div>
 
       <div class="hero-visual">
         <div class="stage">
-          <span class="stage-tag">실제 낭독 샘플</span>
+          <span class="stage-tag">오디오북 납품 샘플</span>
           <div class="book" aria-hidden="true">
-            <span class="book-k">데이런 데모 원고</span>
-            <strong>첫 문장의<br>힘</strong>
-            <span class="book-f">DAYIRUN · AUDIOBOOK</span>
+            <span class="book-k">에세이 · 원고 도입부</span>
+            <strong>저녁의<br>온도</strong>
+            <span class="book-f">5시간 12분 · 낭독 샘플</span>
           </div>
         </div>
         <div class="listen" id="heroPlayer">
@@ -307,29 +327,31 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   <section class="sec sec-quote" id="quote">
     <div class="wrap quote-in">
       <p class="eyebrow">01 — 견적</p>
-      <h2>같은 책, 1/3 가격.</h2>
+      <h2>5시간 책 오디오북, 49만 원입니다.</h2>
 
       <div class="seg" id="quoteSeg" role="group" aria-label="분량 선택">
-        <button type="button" data-q="3" aria-pressed="false">3시간</button>
-        <button type="button" data-q="5" class="is-on" aria-pressed="true">5시간</button>
-        <button type="button" data-q="10" aria-pressed="false">10시간</button>
-        <button type="button" data-q="lecture" aria-pressed="false">강의 10강</button>
+        <button type="button" data-q="3" aria-pressed="false"><span class="seg-l">3시간 책 (30만)</span><span class="seg-s">3시간 책 · 30만</span></button>
+        <button type="button" data-q="5" class="is-on" aria-pressed="true"><span class="seg-l">5시간 책 (49만)</span><span class="seg-s">5시간 책 · 49만</span></button>
+        <button type="button" data-q="10" aria-pressed="false"><span class="seg-l">10시간 책 (95만)</span><span class="seg-s">10시간 책 · 95만</span></button>
+        <button type="button" data-q="bundle" aria-pressed="false"><span class="seg-l">3권 묶음 5시간×3 (120만)</span><span class="seg-s">3권 묶음 · 120만</span></button>
       </div>
 
       <div class="versus" aria-live="polite">
         <div class="vs-col">
           <span class="vs-k">기존 성우 녹음</span>
           <p class="vs-num old"><strong id="qOld">250</strong><span>만 원</span></p>
+          <span class="vs-k sm">기존 대행 견적</span>
+          <p class="vs-num old sm"><strong id="qAi">175</strong><span>만 원</span></p>
         </div>
         <span class="vs-arrow" aria-hidden="true">→</span>
         <div class="vs-col ours">
           <span class="vs-k">데이런</span>
-          <p class="vs-num"><strong id="qNew">90</strong><span>만 원</span></p>
+          <p class="vs-num"><strong id="qNew">49</strong><span>만 원</span></p>
         </div>
       </div>
 
-      <p class="vs-sub"><span id="qBasis">5시간 책 기준</span> · <b id="qSave">160만 원 절감</b></p>
-      <p class="fine">기존 성우 녹음은 1시간 40~60만 원 공개 시세의 중간값 기준 · 모든 금액 부가세 별도</p>
+      <p class="vs-sub"><span id="qBasis">5시간 책 기준</span> · <b id="qSave">201만 원 절감 (80%)</b> · <span id="qAiNote">기존 대행 175만 원 대비 1/3 이하</span></p>
+      <p class="fine">기존 성우 녹음은 1시간 50만 원 공개 시세 기준(5시간 250만 원) · 기존 대행 견적은 시간당 35만 원 기준(5시간 175만 원) · 모든 금액 부가세 별도</p>
     </div>
   </section>
 
@@ -338,33 +360,33 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">02 — 납품물</p>
-        <h2>원고 하나, 세 가지 결과물.</h2>
+        <h2>원고를 받으면 이렇게 납품합니다.</h2>
       </div>
 
       <div class="cards3">
         <article class="dcard">
           <span class="dnum">01</span>
           <h3>대본 교정 + 성우 톤 낭독</h3>
-          <p>숫자·영문·호흡까지 전수 교정한 뒤, 챕터별 MP3로 낭독합니다.</p>
+          <p>숫자·영문·호흡까지 전수 교정한 낭독 대본으로 챕터별 MP3를 읽습니다. 문체는 그대로 둡니다.</p>
         </article>
         <article class="dcard">
           <span class="dnum">02</span>
-          <h3>서점 규격 마스터링</h3>
-          <p>−16 LUFS · 메타데이터 포함. 납품 후 1회 무료 수정.</p>
+          <h3>서점 유통 규격 마스터링</h3>
+          <p>−16 LUFS · 메타데이터 · 1회 무료 수정. 밀리의서재·교보·오디언·예스24 납품 형식에 맞춥니다.</p>
         </article>
         <article class="dcard">
           <span class="dnum">03</span>
           <h3>릴스·쇼츠 홍보 클립 3개</h3>
-          <p>계약 시 1분 하이라이트 영상·음원을 보너스로 드립니다.</p>
+          <p>계약 시 무상 제공. 신간 출간에 맞춰 올릴 1분 하이라이트 클립 3개.</p>
         </article>
       </div>
 
       <div class="tonebar" id="tones">
-        <span class="tb-k">목소리 톤</span>
-        <div class="tb-tabs" role="group" aria-label="목소리 톤 선택">
+        <span class="tb-k">낭독 톤</span>
+        <div class="tb-tabs" role="group" aria-label="낭독 톤 선택">
           <button type="button" class="tb-tab is-on" data-tone="essay" aria-pressed="true"><span class="tb-long">차분한 </span>에세이</button>
           <button type="button" class="tb-tab" data-tone="business" aria-pressed="false"><span class="tb-long">신뢰감 있는 </span>비즈니스</button>
-          <button type="button" class="tb-tab" data-tone="lecture" aria-pressed="false"><span class="tb-long">또렷한 </span>강의</button>
+          <button type="button" class="tb-tab" data-tone="lecture" aria-pressed="false"><span class="tb-long">또렷한 </span>실용·자기계발</button>
         </div>
         <div class="tb-play">
           <button type="button" class="play play-sm" id="tonePlay" aria-label="선택한 톤 재생">
@@ -383,27 +405,27 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">03 — 요금</p>
-        <h2>필요한 만큼만, 단순하게.</h2>
+        <h2>요금은 세 가지입니다.</h2>
       </div>
 
       <div class="plans">
         <a class="plan" href="#apply">
-          <span class="plan-name">30분 파일럿</span>
-          <span class="plan-price"><strong>15만</strong><span>원</span></span>
-          <span class="plan-note">본 제작 시 전액 차감</span>
+          <span class="plan-name">테스트 파일럿 (1시간 분량)</span>
+          <span class="plan-price"><strong>9만</strong><span>원</span></span>
+          <span class="plan-note">본 제작 전환 시 전액 차감 · 품질 먼저 확인</span>
         </a>
         <a class="plan plan-feat" href="#apply">
-          <span class="plan-name">1시간 오디오북</span>
-          <span class="plan-price"><strong>18만</strong><span>원</span><s>정가 25만</s></span>
-          <span class="plan-note">첫 2건 특가 · 1시간 기준</span>
+          <span class="plan-name">단권 오디오북 <span class="plan-badge">BEST</span></span>
+          <span class="plan-price"><strong>10만</strong><span>원</span><em>/ 시간</em><s>정가 25만</s></span>
+          <span class="plan-note">5시간 책 기준 49만 원 · 성우 녹음 250만 원 대비 80% 절감 · 기존 대행 175만 원 대비 1/3 이하</span>
         </a>
         <a class="plan" href="#apply">
-          <span class="plan-name">오디오 강의 10강</span>
-          <span class="plan-price"><strong>50만</strong><span>원</span></span>
-          <span class="plan-note">ISBN 불필요</span>
+          <span class="plan-name">3권 이상 시리즈·구간 묶음</span>
+          <span class="plan-price"><strong>8만</strong><span>원</span><em>/ 시간</em></span>
+          <span class="plan-note">5시간 책 권당 40만 원 · 신간·구간 동시 납품</span>
         </a>
       </div>
-      <p class="plans-fine">모든 금액 부가세 별도 · 카드를 누르면 신청 폼으로 이동합니다.</p>
+      <p class="plans-fine">모든 금액 부가세 별도 · 전자세금계산서 발행 · 종이책은 그대로 두고 신간·구간 오디오북으로 추가 수익을 붙이는 견적입니다.</p>
     </div>
   </section>
 
@@ -411,33 +433,33 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
   <section class="apply" id="apply">
     <div class="wrap apply-grid">
       <div class="apply-copy">
-        <p class="eyebrow eyebrow-light">04 — 무료 샘플</p>
-        <h2>원고 첫 3분,<br>무료로 들어보세요.</h2>
-        <p class="apply-sub">원고 앞 1~2쪽을 보내주시면 영업일 48시간 안에 3분 MP3 샘플을 보내드립니다. 비용은 0원입니다.</p>
+        <p class="eyebrow eyebrow-light">04 — 샘플 신청</p>
+        <h2>원고 앞 1~2쪽으로<br>3분 샘플을 먼저 보내드립니다.</h2>
+        <p class="apply-sub">신간 원고 앞 1~2쪽을 보내주시면 영업일 48시간 안에 3분 MP3 샘플을 보내드립니다. 샘플은 무료입니다. 들어보시고 괜찮으면 테스트 파일럿(1시간 9만 원)부터 시작하시면 됩니다.</p>
         <p class="apply-contact"><a href="tel:01023257844">010-2325-7844</a><span>·</span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></p>
       </div>
 
       <div class="apply-card">
         <form class="form js-form" novalidate>
           <div class="field">
-            <label for="f-title">책 · 강의 제목</label>
-            <input id="f-title" type="text" name="title" placeholder="예: 첫 문장의 힘" autocomplete="off" required>
+            <label for="f-title">도서명</label>
+            <input id="f-title" type="text" name="title" placeholder="예: 저녁의 온도 (5시간 에세이)" autocomplete="off" required>
           </div>
           <div class="field">
             <label for="f-contact">연락처</label>
             <input id="f-contact" type="text" name="contact" placeholder="전화번호 또는 이메일" autocomplete="off" required>
           </div>
           <div class="field">
-            <label for="f-tone">원하는 목소리</label>
+            <label for="f-tone">원하는 낭독 톤</label>
             <select id="f-tone" name="tone">
               <option>차분한 에세이</option>
               <option>신뢰감 있는 비즈니스</option>
-              <option>또렷한 강의</option>
+              <option>또렷한 실용·자기계발</option>
               <option>상담 후 결정</option>
             </select>
           </div>
-          <button class="btn btn-full" type="submit">무료 샘플 신청하기</button>
-          <p class="f-err" hidden>책·강의 제목과 연락처를 입력해 주세요.</p>
+          <button class="btn btn-full" type="submit">3분 샘플 신청하기</button>
+          <p class="f-err" hidden>도서명과 연락처를 입력해 주세요.</p>
           <div class="f-result" hidden>
             <p class="f-result-title">아래 버튼을 누르면 문자 또는 메일 앱으로 연결됩니다.</p>
             <pre class="f-msg"></pre>
@@ -455,16 +477,16 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       <h3 class="faq-h">자주 묻는 질문</h3>
       <div class="faq-list">
         <details>
-          <summary>AI 목소리는 어색하지 않나요?</summary>
-          <p>먼저 3분을 들어보고 판단하세요. 문장을 짧게 끊고 호흡·강조를 잡아 책 전체를 같은 톤으로 읽습니다. 결과가 마음에 들지 않으면 비용은 0원입니다.</p>
+          <summary>음성합성 낭독, 어색하지 않나요?</summary>
+          <p>먼저 3분 샘플을 들어보시고 판단하시면 됩니다. 문장을 짧게 끊고 호흡과 강조를 잡아 책 전체를 같은 톤으로 읽습니다. 샘플이 마음에 들지 않으시면 비용은 없습니다.</p>
         </details>
         <details>
-          <summary>원고를 어디까지 고쳐 주나요?</summary>
-          <p>내용과 문체는 그대로 둡니다. 읽었을 때 걸리는 문장 길이와 호흡, 숫자·약어·고유명사 발음만 다듬습니다.</p>
+          <summary>원고는 어떤 파일로 보내면 되나요?</summary>
+          <p>한글·워드·PDF 모두 됩니다. 낭독용 대본 교정이 포함되어 있어 교정본이 없어도 원고 그대로 보내주시면 됩니다. 내용과 문체는 바꾸지 않고, 읽었을 때 걸리는 문장 길이와 숫자·약어·고유명사 발음만 다듬습니다.</p>
         </details>
         <details>
-          <summary>ISBN이나 출판사가 없어도 되나요?</summary>
-          <p>네. 오디오 강의 10강 패키지(50만 원)로 만들어 스마트스토어·크몽·클래스에서 바로 판매하실 수 있습니다.</p>
+          <summary>서점 오디오북 유통 규격에 맞나요?</summary>
+          <p>−16 LUFS로 마스터링하고 제목·저자·챕터명 메타데이터를 넣어 챕터별 MP3로 납품합니다. 밀리의서재·교보문고·예스24·오디언 등 국내 유통사가 요구하는 형식에 맞춰 드립니다. 보내주신 원고는 제작 목적으로만 사용합니다.</p>
         </details>
       </div>
     </div>
@@ -473,8 +495,16 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
 
 <footer>
   <div class="wrap foot">
-    <span class="foot-brand">데이런<em>오디오북 스튜디오</em></span>
-    <span class="foot-copy">© 2026 DAYIRUN · 인천 남동구 · 모든 금액 부가세 별도</span>
+    <div class="foot-info">
+      <span class="foot-brand">데이런<em>오디오북 스튜디오</em></span>
+      <p class="foot-biz">
+        <span>상호 데이런(DAYIRUN)</span><span>대표 이다솜</span><span>소재지 인천광역시 남동구</span><span>연락처 <a href="tel:01023257844">010-2325-7844</a></span><span><a href="mailto:dayirundayirun@gmail.com">dayirundayirun@gmail.com</a></span><span>전자세금계산서 발행</span>
+      </p>
+      <!-- 사업자등록번호·도로명 주소 확정되면 아래 한 줄을 풀어서 넣습니다.
+      <p class="foot-biz"><span>사업자등록번호 000-00-00000</span><span>인천광역시 남동구 ○○로 00</span></p>
+      -->
+    </div>
+    <span class="foot-copy">© 2026 DAYIRUN · 모든 금액 부가세 별도</span>
   </div>
 </footer>
 
@@ -490,12 +520,12 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
 
   /* ---------- 01 live quote ---------- */
   var QUOTES = {
-    '3': { old: 150, now: 54, basis: '3시간 책 기준', save: 96 },
-    '5': { old: 250, now: 90, basis: '5시간 책 기준', save: 160 },
-    '10': { old: 500, now: 180, basis: '10시간 책 기준', save: 320 },
-    'lecture': { old: 150, now: 50, basis: '강의 10강(약 3시간) 기준', save: 100 }
+    '3': { old: 150, ai: 105, now: 30, basis: '3시간 책 기준', save: 120 },
+    '5': { old: 250, ai: 175, now: 49, basis: '5시간 책 기준', save: 201 },
+    '10': { old: 500, ai: 350, now: 95, basis: '10시간 책 기준', save: 405 },
+    'bundle': { old: 750, ai: 525, now: 120, basis: '5시간 책 3권 묶음(15시간) 기준', save: 630 }
   };
-  var qOld = $('qOld'), qNew = $('qNew'), qBasis = $('qBasis'), qSave = $('qSave');
+  var qOld = $('qOld'), qAi = $('qAi'), qNew = $('qNew'), qBasis = $('qBasis'), qSave = $('qSave'), qAiNote = $('qAiNote');
   var segBtns = document.querySelectorAll('#quoteSeg button');
   function bump(el){
     el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap');
@@ -504,10 +534,12 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     var q = QUOTES[key];
     if (!q) return;
     qOld.textContent = q.old;
+    qAi.textContent = q.ai;
     qNew.textContent = q.now;
     qBasis.textContent = q.basis;
-    qSave.textContent = q.save + '만 원 절감';
-    bump(qOld); bump(qNew);
+    qSave.textContent = q.save + '만 원 절감 (' + Math.round(q.save / q.old * 100) + '%)';
+    qAiNote.textContent = '기존 대행 ' + q.ai + '만 원 대비 ' + (q.ai / q.now >= 3 ? '1/3 이하' : '1/' + (q.ai / q.now).toFixed(1).replace(/\.0$/, '') + ' 수준');
+    bump(qOld); bump(qAi); bump(qNew);
   }
   segBtns.forEach(function(btn){
     btn.addEventListener('click', function(){
@@ -519,6 +551,7 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       setQuote(btn.getAttribute('data-q'));
     });
   });
+  setQuote('5');
 
   /* ---------- audio (hero + tone bar share one player) ---------- */
   var TONES = {
@@ -613,10 +646,10 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
     var err = form.querySelector('.f-err');
     var res = form.querySelector('.f-result');
     function buildMsg(d){
-      var lines = ['[오디오북 3분 샘플 신청]'];
-      lines.push('책·강의 제목: ' + d.title);
+      var lines = ['[신간 오디오북 3분 샘플 신청]'];
+      lines.push('도서명: ' + d.title);
       lines.push('연락처: ' + d.contact);
-      lines.push('원하는 목소리: ' + d.tone);
+      lines.push('원하는 낭독 톤: ' + d.tone);
       return lines.join('\n');
     }
     form.addEventListener('submit', function(e){
@@ -636,7 +669,7 @@ footer{background:#111110;color:rgba(250,250,248,.5);border-top:1px solid rgba(2
       var msg = buildMsg(data);
       form.querySelector('.f-msg').textContent = msg;
       form.querySelector('.f-sms').setAttribute('href', 'sms:01023257844?body=' + encodeURIComponent(msg));
-      form.querySelector('.f-mail').setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[오디오북 3분 샘플 신청] ' + data.title) + '&body=' + encodeURIComponent(msg));
+      form.querySelector('.f-mail').setAttribute('href', 'mailto:dayirundayirun@gmail.com?subject=' + encodeURIComponent('[신간 오디오북 3분 샘플 신청] ' + data.title) + '&body=' + encodeURIComponent(msg));
       res.hidden = false;
       try { res.scrollIntoView({behavior: 'smooth', block: 'nearest'}); } catch(_e){}
     });
